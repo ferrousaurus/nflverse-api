@@ -1,6 +1,10 @@
-# Local development stack: Redis + the API.
-#   docker compose up -d
-#   uv run uvicorn nflverse_api.main:app --reload
+# Full local stack: Redis + the API.
+#
+#   docker compose up --build
+#
+# Requires NFLVERSE_API_KEY in the environment or a local .env file
+# (see .env.example). Optional variables (NFLVERSE_TTL_OVERRIDES,
+# MCP_ALLOWED_HOSTS, ...) pass through from the environment as well.
 services:
   redis:
     image: redis:8-alpine
@@ -14,18 +18,25 @@ services:
       timeout: 3s
       retries: 5
 
-  # Optional: run the API itself in Docker. The image build is left as an
-  # exercise for deployment; most contributors run it with uv on the host.
-  # api:
-  #   build: .
-  #   environment:
-  #     REDIS_URL: redis://redis:6379/0
-  #     NFLVERSE_API_KEY: change-me
-  #   ports:
-  #     - "8000:8000"
-  #   depends_on:
-  #     redis:
-  #       condition: service_healthy
+  api:
+    build: .
+    image: nflverse-api:local
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      NFLVERSE_API_KEY: ${NFLVERSE_API_KEY:?set NFLVERSE_API_KEY in .env or your shell}
+      NFLVERSE_API_KEYS: ${NFLVERSE_API_KEYS:-}
+      NFLVERSE_TTL_OVERRIDES: ${NFLVERSE_TTL_OVERRIDES:-}
+      MCP_ALLOWED_HOSTS: ${MCP_ALLOWED_HOSTS:-}
+      MCP_ALLOWED_ORIGINS: ${MCP_ALLOWED_ORIGINS:-}
+    ports:
+      - "8000:8000"
+    volumes:
+      # Keeps nflreadpy's parquet downloads across restarts.
+      - nflreadpy-cache:/app/.cache/nflreadpy
+    depends_on:
+      redis:
+        condition: service_healthy
 
 volumes:
   redis-data:
+  nflreadpy-cache:

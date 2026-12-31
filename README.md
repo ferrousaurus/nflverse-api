@@ -14,7 +14,10 @@ Bearer authentication, an OpenAPI spec, and an MCP endpoint.
 
 ## Quick start
 
-Requires [uv](https://docs.astral.sh/uv/) and Docker (for Redis).
+Two options:
+
+- **Everything in Docker** (needs only Docker): see [Run with Docker](#run-with-docker) below — `docker compose up --build`.
+- **On the host** (needs [uv](https://docs.astral.sh/uv/) and Docker for Redis):
 
 ```bash
 # 1. dependencies
@@ -42,6 +45,39 @@ curl -H "Authorization: Bearer <key>" http://localhost:8000/api/teams
 curl -H "Authorization: Bearer <key>" "http://localhost:8000/api/teams/KC/stats?season=2026"
 curl -H "Authorization: Bearer <key>" "http://localhost:8000/api/schedules?season=2026&team=KC"
 ```
+
+## Run with Docker
+
+The full stack (API + Redis) is one command - the image is built by the
+included [Dockerfile](Dockerfile) (multi-stage, non-root, with a healthcheck):
+
+```bash
+export NFLVERSE_API_KEY=<key>   # or put it in .env; see .env.example
+docker compose up --build
+```
+
+- The API listens on `http://localhost:8000`; dependencies come from the
+  lockfile (`uv sync --frozen`), so the build is reproducible.
+- `nflreadpy-cache` is a named volume mounted at `/app/.cache/nflreadpy`, so
+  downloaded parquet files survive container restarts.
+- The compose healthcheck polls the public `/api/health` endpoint.
+- Optional variables (`NFLVERSE_TTL_OVERRIDES`, `MCP_ALLOWED_HOSTS`,
+  `MCP_ALLOWED_ORIGINS`) pass through from your environment or `.env`.
+
+Standalone (bring your own Redis):
+
+```bash
+docker build -t nflverse-api .
+docker run -p 8000:8000 \
+  -e NFLVERSE_API_KEY=<key> \
+  -e REDIS_URL=redis://your-redis:6379/0 \
+  nflverse-api
+```
+
+> [!TIP]
+> The MCP endpoint's DNS-rebinding protection accepts localhost Host headers
+> out of the box. When you front the container with a real hostname, set
+> `MCP_ALLOWED_HOSTS` (and usually `MCP_ALLOWED_ORIGINS`) to match.
 
 > [!NOTE]
 > The library on PyPI is `nflreadpy` — the repo was renamed from
@@ -182,7 +218,8 @@ uv run pytest                             # fast test suite (62 tests)
 uv run pytest -m network                  # include tests that download data
 uv run ruff check . && uv run ruff format --check .
 uv run python scripts/extract_schemas.py  # refresh docs schemas from real data
-uv run python scripts/verify_live.py      # end-to-end checks vs a running server
+uv run python scripts/verify_live.py       # end-to-end checks vs a running server
+docker compose up --build                 # full stack in Docker
 ```
 
 Project layout:
