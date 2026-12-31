@@ -1,0 +1,7510 @@
+{
+ "generated_at": "2026-12-31T12:49:03",
+ "reference_season": 2026,
+ "reference_roster_season": 2026,
+ "datasets": {
+  "teams": {
+   "n_rows": 32,
+   "n_columns": 16,
+   "columns": [
+    [
+     "team_abbr",
+     "String"
+    ],
+    [
+     "team_name",
+     "String"
+    ],
+    [
+     "team_id",
+     "String"
+    ],
+    [
+     "team_nick",
+     "String"
+    ],
+    [
+     "team_conf",
+     "String"
+    ],
+    [
+     "team_division",
+     "String"
+    ],
+    [
+     "team_color",
+     "String"
+    ],
+    [
+     "team_color2",
+     "String"
+    ],
+    [
+     "team_color3",
+     "String"
+    ],
+    [
+     "team_color4",
+     "String"
+    ],
+    [
+     "team_logo_wikipedia",
+     "String"
+    ],
+    [
+     "team_logo_espn",
+     "String"
+    ],
+    [
+     "team_wordmark",
+     "String"
+    ],
+    [
+     "team_conference_logo",
+     "String"
+    ],
+    [
+     "team_league_logo",
+     "String"
+    ],
+    [
+     "team_logo_squared",
+     "String"
+    ]
+   ],
+   "sample": {
+    "team_abbr": "ARI",
+    "team_name": "Arizona Cardinals",
+    "team_id": "3800",
+    "team_nick": "Cardinals",
+    "team_conf": "NFC",
+    "team_division": "NFC West",
+    "team_color": "#97233F",
+    "team_color2": "#000000",
+    "team_color3": "#ffb612",
+    "team_color4": "#a5acaf",
+    "team_logo_wikipedia": "https://upload.wikimedia.org/wikipedia/en/thumb/7/72/Arizona_Cardinals_logo.svg/179px-Arizona_Cardinals_logo.svg.png",
+    "team_logo_espn": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+    "team_wordmark": "https://github.com/nflverse/nflverse-pbp/raw/master/wordmarks/ARI.png",
+    "team_conference_logo": "https://github.com/nflverse/nflverse-pbp/raw/master/NFC.png",
+    "team_league_logo": "https://raw.githubusercontent.com/nflverse/nflverse-pbp/master/NFL.png",
+    "team_logo_squared": "https://github.com/nflverse/nflverse-pbp/raw/master/squared_logos/ARI.png"
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-03-27 11:49:44 EDT', 'nflverse_type': 'teams data'}"
+  },
+  "players": {
+   "n_rows": 26515,
+   "n_columns": 39,
+   "columns": [
+    [
+     "gsis_id",
+     "String"
+    ],
+    [
+     "display_name",
+     "String"
+    ],
+    [
+     "common_first_name",
+     "String"
+    ],
+    [
+     "first_name",
+     "String"
+    ],
+    [
+     "last_name",
+     "String"
+    ],
+    [
+     "short_name",
+     "String"
+    ],
+    [
+     "football_name",
+     "String"
+    ],
+    [
+     "suffix",
+     "String"
+    ],
+    [
+     "esb_id",
+     "String"
+    ],
+    [
+     "nfl_id",
+     "String"
+    ],
+    [
+     "pfr_id",
+     "String"
+    ],
+    [
+     "pff_id",
+     "String"
+    ],
+    [
+     "otc_id",
+     "String"
+    ],
+    [
+     "espn_id",
+     "String"
+    ],
+    [
+     "smart_id",
+     "String"
+    ],
+    [
+     "birth_date",
+     "String"
+    ],
+    [
+     "position_group",
+     "String"
+    ],
+    [
+     "position",
+     "String"
+    ],
+    [
+     "ngs_position_group",
+     "String"
+    ],
+    [
+     "ngs_position",
+     "String"
+    ],
+    [
+     "height",
+     "Int32"
+    ],
+    [
+     "weight",
+     "Int32"
+    ],
+    [
+     "headshot",
+     "String"
+    ],
+    [
+     "college_name",
+     "String"
+    ],
+    [
+     "college_conference",
+     "String"
+    ],
+    [
+     "jersey_number",
+     "String"
+    ],
+    [
+     "rookie_season",
+     "Int32"
+    ],
+    [
+     "last_season",
+     "Int32"
+    ],
+    [
+     "latest_team",
+     "String"
+    ],
+    [
+     "status",
+     "String"
+    ],
+    [
+     "ngs_status",
+     "String"
+    ],
+    [
+     "ngs_status_short_description",
+     "String"
+    ],
+    [
+     "years_of_experience",
+     "Int32"
+    ],
+    [
+     "pff_position",
+     "String"
+    ],
+    [
+     "pff_status",
+     "String"
+    ],
+    [
+     "draft_year",
+     "Int32"
+    ],
+    [
+     "draft_round",
+     "Int32"
+    ],
+    [
+     "draft_pick",
+     "Int32"
+    ],
+    [
+     "draft_team",
+     "String"
+    ]
+   ],
+   "sample": {
+    "gsis_id": "00-0028830",
+    "display_name": "Isaako Aaitui",
+    "common_first_name": "Isaako",
+    "first_name": "Isaako",
+    "last_name": "Aaitui",
+    "short_name": null,
+    "football_name": null,
+    "suffix": null,
+    "esb_id": "AAI622937",
+    "nfl_id": null,
+    "pfr_id": "AaitIs00",
+    "pff_id": "6998",
+    "otc_id": "2535",
+    "espn_id": "14856",
+    "smart_id": "32004141-4962-2937-61ff-017b1804dec6",
+    "birth_date": "1987-01-25",
+    "position_group": "DL",
+    "position": "NT",
+    "ngs_position_group": null,
+    "ngs_position": null,
+    "height": 76,
+    "weight": 307,
+    "headshot": "https://static.www.nfl.com/image/private/f_auto,q_auto/league/hwncbbaztu3pc5unqgnj",
+    "college_name": "UNLV",
+    "college_conference": null,
+    "jersey_number": "0",
+    "rookie_season": 2011,
+    "last_season": 2014,
+    "latest_team": "WAS",
+    "status": "DEV",
+    "ngs_status": null,
+    "ngs_status_short_description": null,
+    "years_of_experience": 2,
+    "pff_position": "DI",
+    "pff_status": null,
+    "draft_year": null,
+    "draft_round": null,
+    "draft_pick": null,
+    "draft_team": null
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 03:09:03 EST', 'nflverse_type': 'nflverse Pla"
+  },
+  "contracts": {
+   "n_rows": 54330,
+   "n_columns": 26,
+   "columns": [
+    [
+     "player",
+     "String"
+    ],
+    [
+     "position",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "is_active",
+     "Boolean"
+    ],
+    [
+     "year_signed",
+     "Int32"
+    ],
+    [
+     "years",
+     "Int32"
+    ],
+    [
+     "value",
+     "Float64"
+    ],
+    [
+     "apy",
+     "Float64"
+    ],
+    [
+     "guaranteed",
+     "Float64"
+    ],
+    [
+     "apy_cap_pct",
+     "Float64"
+    ],
+    [
+     "inflated_value",
+     "Float64"
+    ],
+    [
+     "inflated_apy",
+     "Float64"
+    ],
+    [
+     "inflated_guaranteed",
+     "Float64"
+    ],
+    [
+     "player_page",
+     "String"
+    ],
+    [
+     "otc_id",
+     "Int32"
+    ],
+    [
+     "gsis_id",
+     "String"
+    ],
+    [
+     "height",
+     "String"
+    ],
+    [
+     "weight",
+     "String"
+    ],
+    [
+     "college",
+     "String"
+    ],
+    [
+     "draft_year",
+     "Int32"
+    ],
+    [
+     "draft_round",
+     "Int32"
+    ],
+    [
+     "draft_overall",
+     "Int32"
+    ],
+    [
+     "draft_team",
+     "String"
+    ],
+    [
+     "date_of_birth",
+     "String"
+    ],
+    [
+     "season_history",
+     "List(Struct({'year': String, 'team': String, 'base_salary': Float64, 'prorated_bonus': Float64, 'option_bonus': Float64, 'roster_bonus': Float64, 'guaranteed_salary': Float64, 'cap_number': Float64, 'cap_percent': Float64, 'cash_paid': Float64, 'workout_bonus': Float64, 'per_game_roster_bonus': Float64, 'other_bonus': Float64}))"
+    ],
+    [
+     "contract_history",
+     "List(Struct({'team': String, 'contract_type': String, 'status': String, 'year_signed': Int32, 'yrs': Int32, 'total': Float64, 'apy': Float64, 'guarantees': Float64, 'amount_earned': Float64, 'percent_earned': Float64, 'effective_apy': Float64}))"
+    ]
+   ],
+   "sample": {
+    "player": "Joe Burrow",
+    "position": "QB",
+    "team": "Bengals",
+    "is_active": true,
+    "year_signed": 2023,
+    "years": 5,
+    "value": 275.0,
+    "apy": 55.0,
+    "guaranteed": 146.51,
+    "apy_cap_pct": 0.245,
+    "inflated_value": 368.460854,
+    "inflated_apy": 73.692171,
+    "inflated_guaranteed": 196.302544,
+    "player_page": "https://overthecap.com/player/joe-burrow/8741/",
+    "otc_id": 8741,
+    "gsis_id": "00-0036442",
+    "height": "6'4\"",
+    "weight": "215",
+    "college": "LSU",
+    "draft_year": 2020,
+    "draft_round": 1,
+    "draft_overall": 1,
+    "draft_team": "Bengals",
+    "date_of_birth": null,
+    "season_history": "[{'year': '2020', 'team': 'Bengals', 'base_salary': 0.61, 'prorated_bonus': 5.97",
+    "contract_history": "[{'team': 'Bengals', 'contract_type': 'Drafted', 'status': 'Extended', 'year_sig"
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 02:01:45 EST', 'nflverse_type': 'Historical C"
+  },
+  "schedules": {
+   "n_rows": 272,
+   "n_columns": 46,
+   "columns": [
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "game_type",
+     "String"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "gameday",
+     "String"
+    ],
+    [
+     "weekday",
+     "String"
+    ],
+    [
+     "gametime",
+     "String"
+    ],
+    [
+     "away_team",
+     "String"
+    ],
+    [
+     "away_score",
+     "Int32"
+    ],
+    [
+     "home_team",
+     "String"
+    ],
+    [
+     "home_score",
+     "Int32"
+    ],
+    [
+     "location",
+     "String"
+    ],
+    [
+     "result",
+     "Int32"
+    ],
+    [
+     "total",
+     "Int32"
+    ],
+    [
+     "overtime",
+     "Int32"
+    ],
+    [
+     "old_game_id",
+     "String"
+    ],
+    [
+     "gsis",
+     "Int32"
+    ],
+    [
+     "nfl_detail_id",
+     "String"
+    ],
+    [
+     "pfr",
+     "String"
+    ],
+    [
+     "pff",
+     "Int32"
+    ],
+    [
+     "espn",
+     "String"
+    ],
+    [
+     "ftn",
+     "Int32"
+    ],
+    [
+     "away_rest",
+     "Int32"
+    ],
+    [
+     "home_rest",
+     "Int32"
+    ],
+    [
+     "away_moneyline",
+     "Int32"
+    ],
+    [
+     "home_moneyline",
+     "Int32"
+    ],
+    [
+     "spread_line",
+     "Float64"
+    ],
+    [
+     "away_spread_odds",
+     "Int32"
+    ],
+    [
+     "home_spread_odds",
+     "Int32"
+    ],
+    [
+     "total_line",
+     "Float64"
+    ],
+    [
+     "under_odds",
+     "Int32"
+    ],
+    [
+     "over_odds",
+     "Int32"
+    ],
+    [
+     "div_game",
+     "Int32"
+    ],
+    [
+     "roof",
+     "String"
+    ],
+    [
+     "surface",
+     "String"
+    ],
+    [
+     "temp",
+     "Int32"
+    ],
+    [
+     "wind",
+     "Int32"
+    ],
+    [
+     "away_qb_id",
+     "String"
+    ],
+    [
+     "home_qb_id",
+     "String"
+    ],
+    [
+     "away_qb_name",
+     "String"
+    ],
+    [
+     "home_qb_name",
+     "String"
+    ],
+    [
+     "away_coach",
+     "String"
+    ],
+    [
+     "home_coach",
+     "String"
+    ],
+    [
+     "referee",
+     "String"
+    ],
+    [
+     "stadium_id",
+     "String"
+    ],
+    [
+     "stadium",
+     "String"
+    ]
+   ],
+   "sample": {
+    "game_id": "2026_01_NE_SEA",
+    "season": 2026,
+    "game_type": "REG",
+    "week": 1,
+    "gameday": "2026-09-09",
+    "weekday": "Wednesday",
+    "gametime": "20:20",
+    "away_team": "NE",
+    "away_score": 10,
+    "home_team": "SEA",
+    "home_score": 13,
+    "location": "Home",
+    "result": 3,
+    "total": 23,
+    "overtime": 0,
+    "old_game_id": "2026090900",
+    "gsis": 60178,
+    "nfl_detail_id": null,
+    "pfr": "202609090sea",
+    "pff": 30606,
+    "espn": "401872656",
+    "ftn": 7019,
+    "away_rest": 7,
+    "home_rest": 7,
+    "away_moneyline": 140,
+    "home_moneyline": -166,
+    "spread_line": 3.0,
+    "away_spread_odds": -102,
+    "home_spread_odds": -118,
+    "total_line": 44.5,
+    "under_odds": -112,
+    "over_odds": -108,
+    "div_game": 0,
+    "roof": "outdoors",
+    "surface": "fieldturf",
+    "temp": 74,
+    "wind": 6,
+    "away_qb_id": "00-0039851",
+    "home_qb_id": "00-0034869",
+    "away_qb_name": "Drake Maye",
+    "home_qb_name": "Sam Darnold",
+    "away_coach": "Mike Vrabel",
+    "home_coach": "Mike Macdonald",
+    "referee": "Adrian Hill",
+    "stadium_id": "SEA00",
+    "stadium": "Lumen Field"
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 13:45:55 EST', 'nflverse_type': 'games and sc"
+  },
+  "rosters": {
+   "n_rows": 3112,
+   "n_columns": 36,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "position",
+     "String"
+    ],
+    [
+     "depth_chart_position",
+     "String"
+    ],
+    [
+     "jersey_number",
+     "Int32"
+    ],
+    [
+     "status",
+     "String"
+    ],
+    [
+     "full_name",
+     "String"
+    ],
+    [
+     "first_name",
+     "String"
+    ],
+    [
+     "last_name",
+     "String"
+    ],
+    [
+     "birth_date",
+     "Date"
+    ],
+    [
+     "height",
+     "Int32"
+    ],
+    [
+     "weight",
+     "Int32"
+    ],
+    [
+     "college",
+     "String"
+    ],
+    [
+     "gsis_id",
+     "String"
+    ],
+    [
+     "espn_id",
+     "String"
+    ],
+    [
+     "sportradar_id",
+     "String"
+    ],
+    [
+     "yahoo_id",
+     "String"
+    ],
+    [
+     "rotowire_id",
+     "String"
+    ],
+    [
+     "pff_id",
+     "String"
+    ],
+    [
+     "pfr_id",
+     "String"
+    ],
+    [
+     "fantasy_data_id",
+     "String"
+    ],
+    [
+     "sleeper_id",
+     "String"
+    ],
+    [
+     "years_exp",
+     "Int32"
+    ],
+    [
+     "headshot_url",
+     "String"
+    ],
+    [
+     "ngs_position",
+     "String"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "game_type",
+     "String"
+    ],
+    [
+     "status_description_abbr",
+     "String"
+    ],
+    [
+     "football_name",
+     "String"
+    ],
+    [
+     "esb_id",
+     "String"
+    ],
+    [
+     "gsis_it_id",
+     "String"
+    ],
+    [
+     "smart_id",
+     "String"
+    ],
+    [
+     "entry_year",
+     "Int32"
+    ],
+    [
+     "rookie_year",
+     "Int32"
+    ],
+    [
+     "draft_club",
+     "String"
+    ],
+    [
+     "draft_number",
+     "Int32"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "team": "PIT",
+    "position": "QB",
+    "depth_chart_position": "QB",
+    "jersey_number": 8,
+    "status": "CUT",
+    "full_name": "Aaron Rodgers",
+    "first_name": "Aaron",
+    "last_name": "Rodgers",
+    "birth_date": "1983-12-02",
+    "height": 74,
+    "weight": 225,
+    "college": "California; Butte College",
+    "gsis_id": "00-0023459",
+    "espn_id": "8439",
+    "sportradar_id": "0ce48193-e2fa-466e-a986-33f751add206",
+    "yahoo_id": "7200",
+    "rotowire_id": "4307",
+    "pff_id": "2241",
+    "pfr_id": "RodgAa00",
+    "fantasy_data_id": "2593",
+    "sleeper_id": "96",
+    "years_exp": 21,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dypvakakxhccxs67tb0y",
+    "ngs_position": null,
+    "week": 12,
+    "game_type": "REG",
+    "status_description_abbr": "W03",
+    "football_name": "Aaron",
+    "esb_id": "ROD339293",
+    "gsis_it_id": "29851",
+    "smart_id": "3200524f-4433-9293-a3cf-ad7758d03003",
+    "entry_year": 2005,
+    "rookie_year": 2005,
+    "draft_club": "GB",
+    "draft_number": 24
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 12:02:29 EST', 'nflverse_type': 'roster data'"
+  },
+  "team_stats": {
+   "n_rows": 480,
+   "n_columns": 138,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "opponent_team",
+     "String"
+    ],
+    [
+     "completions",
+     "Int32"
+    ],
+    [
+     "attempts",
+     "Int32"
+    ],
+    [
+     "passing_yards",
+     "Int32"
+    ],
+    [
+     "passing_tds",
+     "Int32"
+    ],
+    [
+     "passing_interceptions",
+     "Int32"
+    ],
+    [
+     "sacks_suffered",
+     "Int32"
+    ],
+    [
+     "sack_yards_lost",
+     "Int32"
+    ],
+    [
+     "sack_fumbles",
+     "Int32"
+    ],
+    [
+     "sack_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "passing_air_yards",
+     "Int32"
+    ],
+    [
+     "passing_yards_after_catch",
+     "Int32"
+    ],
+    [
+     "passing_first_downs",
+     "Int32"
+    ],
+    [
+     "passing_epa",
+     "Float64"
+    ],
+    [
+     "passing_cpoe",
+     "Float64"
+    ],
+    [
+     "passing_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "passing_10",
+     "Int32"
+    ],
+    [
+     "passing_16",
+     "Int32"
+    ],
+    [
+     "passing_20",
+     "Int32"
+    ],
+    [
+     "passing_40",
+     "Int32"
+    ],
+    [
+     "carries",
+     "Int32"
+    ],
+    [
+     "rushing_yards",
+     "Int32"
+    ],
+    [
+     "rushing_tds",
+     "Int32"
+    ],
+    [
+     "rushing_fumbles",
+     "Int32"
+    ],
+    [
+     "rushing_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "rushing_first_downs",
+     "Int32"
+    ],
+    [
+     "rushing_epa",
+     "Float64"
+    ],
+    [
+     "rushing_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "rushing_10",
+     "Int32"
+    ],
+    [
+     "rushing_12",
+     "Int32"
+    ],
+    [
+     "rushing_20",
+     "Int32"
+    ],
+    [
+     "rushing_40",
+     "Int32"
+    ],
+    [
+     "receptions",
+     "Int32"
+    ],
+    [
+     "targets",
+     "Int32"
+    ],
+    [
+     "receiving_yards",
+     "Int32"
+    ],
+    [
+     "receiving_tds",
+     "Int32"
+    ],
+    [
+     "receiving_fumbles",
+     "Int32"
+    ],
+    [
+     "receiving_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "receiving_air_yards",
+     "Int32"
+    ],
+    [
+     "receiving_yards_after_catch",
+     "Int32"
+    ],
+    [
+     "receiving_first_downs",
+     "Int32"
+    ],
+    [
+     "receiving_epa",
+     "Float64"
+    ],
+    [
+     "receiving_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "receiving_10",
+     "Int32"
+    ],
+    [
+     "receiving_16",
+     "Int32"
+    ],
+    [
+     "receiving_20",
+     "Int32"
+    ],
+    [
+     "receiving_40",
+     "Int32"
+    ],
+    [
+     "special_teams_tds",
+     "Int32"
+    ],
+    [
+     "def_tackles_solo",
+     "Int32"
+    ],
+    [
+     "def_tackles_with_assist",
+     "Int32"
+    ],
+    [
+     "def_tackle_assists",
+     "Int32"
+    ],
+    [
+     "def_tackles_for_loss",
+     "Int32"
+    ],
+    [
+     "def_tackles_for_loss_yards",
+     "Int32"
+    ],
+    [
+     "def_fumbles_forced",
+     "Int32"
+    ],
+    [
+     "def_sacks",
+     "Float64"
+    ],
+    [
+     "def_sack_yards",
+     "Float64"
+    ],
+    [
+     "def_qb_hits",
+     "Int32"
+    ],
+    [
+     "def_interceptions",
+     "Int32"
+    ],
+    [
+     "def_interception_yards",
+     "Int32"
+    ],
+    [
+     "def_pass_defended",
+     "Int32"
+    ],
+    [
+     "def_tds",
+     "Int32"
+    ],
+    [
+     "def_fumbles",
+     "Int32"
+    ],
+    [
+     "def_safeties",
+     "Int32"
+    ],
+    [
+     "def_punt_blocks",
+     "Int32"
+    ],
+    [
+     "def_pat_blocks",
+     "Int32"
+    ],
+    [
+     "def_fg_blocks",
+     "Int32"
+    ],
+    [
+     "def_2pt_atts",
+     "Int32"
+    ],
+    [
+     "def_2pt_made",
+     "Int32"
+    ],
+    [
+     "misc_yards",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_own",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_yards_own",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_opp",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_yards_opp",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_tds",
+     "Int32"
+    ],
+    [
+     "penalties",
+     "Int32"
+    ],
+    [
+     "penalty_yards",
+     "Int32"
+    ],
+    [
+     "timeouts",
+     "Int32"
+    ],
+    [
+     "fumbles_forced_by_opp",
+     "Int32"
+    ],
+    [
+     "fumbles_not_forced",
+     "Int32"
+    ],
+    [
+     "fumbles_out_of_bounds",
+     "Int32"
+    ],
+    [
+     "fumbles_total",
+     "Int32"
+    ],
+    [
+     "fumbles_lost_total",
+     "Int32"
+    ],
+    [
+     "punt_returns",
+     "Int32"
+    ],
+    [
+     "punt_return_yards",
+     "Int32"
+    ],
+    [
+     "kickoff_returns",
+     "Int32"
+    ],
+    [
+     "kickoff_return_yards",
+     "Int32"
+    ],
+    [
+     "fg_made",
+     "Int32"
+    ],
+    [
+     "fg_att",
+     "Int32"
+    ],
+    [
+     "fg_missed",
+     "Int32"
+    ],
+    [
+     "fg_blocked",
+     "Int32"
+    ],
+    [
+     "fg_long",
+     "Int32"
+    ],
+    [
+     "fg_pct",
+     "Float64"
+    ],
+    [
+     "fg_made_0_19",
+     "Int32"
+    ],
+    [
+     "fg_made_20_29",
+     "Int32"
+    ],
+    [
+     "fg_made_30_39",
+     "Int32"
+    ],
+    [
+     "fg_made_40_49",
+     "Int32"
+    ],
+    [
+     "fg_made_50_59",
+     "Int32"
+    ],
+    [
+     "fg_made_60_",
+     "Int32"
+    ],
+    [
+     "fg_missed_0_19",
+     "Int32"
+    ],
+    [
+     "fg_missed_20_29",
+     "Int32"
+    ],
+    [
+     "fg_missed_30_39",
+     "Int32"
+    ],
+    [
+     "fg_missed_40_49",
+     "Int32"
+    ],
+    [
+     "fg_missed_50_59",
+     "Int32"
+    ],
+    [
+     "fg_missed_60_",
+     "Int32"
+    ],
+    [
+     "fg_made_list",
+     "String"
+    ],
+    [
+     "fg_missed_list",
+     "String"
+    ],
+    [
+     "fg_blocked_list",
+     "String"
+    ],
+    [
+     "fg_made_distance",
+     "Int32"
+    ],
+    [
+     "fg_missed_distance",
+     "Int32"
+    ],
+    [
+     "fg_blocked_distance",
+     "Int32"
+    ],
+    [
+     "pat_made",
+     "Int32"
+    ],
+    [
+     "pat_att",
+     "Int32"
+    ],
+    [
+     "pat_missed",
+     "Int32"
+    ],
+    [
+     "pat_blocked",
+     "Int32"
+    ],
+    [
+     "pat_pct",
+     "Float64"
+    ],
+    [
+     "gwfg_made",
+     "Int32"
+    ],
+    [
+     "gwfg_att",
+     "Int32"
+    ],
+    [
+     "gwfg_missed",
+     "Int32"
+    ],
+    [
+     "gwfg_blocked",
+     "Int32"
+    ],
+    [
+     "gwfg_distance",
+     "Int32"
+    ],
+    [
+     "pt_att",
+     "Int32"
+    ],
+    [
+     "pt_blocked",
+     "Int32"
+    ],
+    [
+     "pt_long",
+     "Int32"
+    ],
+    [
+     "pt_yards",
+     "Int32"
+    ],
+    [
+     "pt_inside_20",
+     "Int32"
+    ],
+    [
+     "pt_out_of_bounds",
+     "Int32"
+    ],
+    [
+     "pt_downed",
+     "Int32"
+    ],
+    [
+     "pt_touchback",
+     "Int32"
+    ],
+    [
+     "pt_fair_caught",
+     "Int32"
+    ],
+    [
+     "pt_returned",
+     "Int32"
+    ],
+    [
+     "pt_return_yards",
+     "Int32"
+    ],
+    [
+     "pt_return_tds",
+     "Int32"
+    ],
+    [
+     "pt_net_yards",
+     "Int32"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "week": 1,
+    "team": "ARI",
+    "season_type": "REG",
+    "game_id": "2026_01_ARI_LAC",
+    "opponent_team": "LAC",
+    "completions": 27,
+    "attempts": 37,
+    "passing_yards": 277,
+    "passing_tds": 1,
+    "passing_interceptions": 0,
+    "sacks_suffered": 1,
+    "sack_yards_lost": 0,
+    "sack_fumbles": 0,
+    "sack_fumbles_lost": 0,
+    "passing_air_yards": 283,
+    "passing_yards_after_catch": 98,
+    "passing_first_downs": 15,
+    "passing_epa": 7.666192472262322,
+    "passing_cpoe": 5.039068412136388,
+    "passing_2pt_conversions": 0,
+    "passing_10": 13,
+    "passing_16": 4,
+    "passing_20": 2,
+    "passing_40": 0,
+    "carries": 34,
+    "rushing_yards": 116,
+    "rushing_tds": 1,
+    "rushing_fumbles": 0,
+    "rushing_fumbles_lost": 0,
+    "rushing_first_downs": 7,
+    "rushing_epa": -0.5844280324017459,
+    "rushing_2pt_conversions": 0,
+    "rushing_10": 3,
+    "rushing_12": 1,
+    "rushing_20": 0,
+    "rushing_40": 0,
+    "receptions": 27,
+    "targets": 37,
+    "receiving_yards": 277,
+    "receiving_tds": 1,
+    "receiving_fumbles": 0,
+    "receiving_fumbles_lost": 0,
+    "receiving_air_yards": 283,
+    "receiving_yards_after_catch": 98,
+    "receiving_first_downs": 15,
+    "receiving_epa": 9.001299016604372,
+    "receiving_2pt_conversions": 0,
+    "receiving_10": 13,
+    "receiving_16": 4,
+    "receiving_20": 2,
+    "receiving_40": 0,
+    "special_teams_tds": 0,
+    "def_tackles_solo": 33,
+    "def_tackles_with_assist": 1,
+    "def_tackle_assists": 19,
+    "def_tackles_for_loss": 5,
+    "def_tackles_for_loss_yards": 22,
+    "def_fumbles_forced": 1,
+    "def_sacks": 3.0,
+    "def_sack_yards": 22.0,
+    "def_qb_hits": 5,
+    "def_interceptions": 1,
+    "def_interception_yards": 0,
+    "def_pass_defended": 6,
+    "def_tds": 0,
+    "def_fumbles": 0,
+    "def_safeties": 0,
+    "def_punt_blocks": 1,
+    "def_pat_blocks": 0,
+    "def_fg_blocks": 0,
+    "def_2pt_atts": 0,
+    "def_2pt_made": 0,
+    "misc_yards": 0,
+    "fumble_recovery_own": 0,
+    "fumble_recovery_yards_own": 0,
+    "fumble_recovery_opp": 1,
+    "fumble_recovery_yards_opp": 0,
+    "fumble_recovery_tds": 0,
+    "penalties": 8,
+    "penalty_yards": 111,
+    "timeouts": 3,
+    "fumbles_forced_by_opp": 0,
+    "fumbles_not_forced": 0,
+    "fumbles_out_of_bounds": 0,
+    "fumbles_total": 0,
+    "fumbles_lost_total": 0,
+    "punt_returns": 0,
+    "punt_return_yards": 0,
+    "kickoff_returns": 3,
+    "kickoff_return_yards": 69,
+    "fg_made": 4,
+    "fg_att": 5,
+    "fg_missed": 1,
+    "fg_blocked": 0,
+    "fg_long": 49,
+    "fg_pct": 0.8,
+    "fg_made_0_19": 0,
+    "fg_made_20_29": 1,
+    "fg_made_30_39": 1,
+    "fg_made_40_49": 2,
+    "fg_made_50_59": 0,
+    "fg_made_60_": 0,
+    "fg_missed_0_19": 0,
+    "fg_missed_20_29": 0,
+    "fg_missed_30_39": 0,
+    "fg_missed_40_49": 0,
+    "fg_missed_50_59": 1,
+    "fg_missed_60_": 0,
+    "fg_made_list": "27;44;34;49",
+    "fg_missed_list": "54",
+    "fg_blocked_list": null,
+    "fg_made_distance": 154,
+    "fg_missed_distance": 54,
+    "fg_blocked_distance": 0,
+    "pat_made": 2,
+    "pat_att": 2,
+    "pat_missed": 0,
+    "pat_blocked": 0,
+    "pat_pct": 1.0,
+    "gwfg_made": 0,
+    "gwfg_att": 0,
+    "gwfg_missed": 0,
+    "gwfg_blocked": 0,
+    "gwfg_distance": 0,
+    "pt_att": 3,
+    "pt_blocked": 0,
+    "pt_long": 61,
+    "pt_yards": 158,
+    "pt_inside_20": 1,
+    "pt_out_of_bounds": 0,
+    "pt_downed": 0,
+    "pt_touchback": 2,
+    "pt_fair_caught": 1,
+    "pt_returned": 0,
+    "pt_return_yards": 0,
+    "pt_return_tds": 0,
+    "pt_net_yards": 118
+   },
+   "nflverse_metadata": "{'nflverse_nflfastR_version': '7.0.0.9003', 'nflverse_timestamp': '2026-12-31 05"
+  },
+  "team_stats_reg": {
+   "n_rows": 32,
+   "n_columns": 136,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "games",
+     "Int32"
+    ],
+    [
+     "completions",
+     "Int32"
+    ],
+    [
+     "attempts",
+     "Int32"
+    ],
+    [
+     "passing_yards",
+     "Int32"
+    ],
+    [
+     "passing_tds",
+     "Int32"
+    ],
+    [
+     "passing_interceptions",
+     "Int32"
+    ],
+    [
+     "sacks_suffered",
+     "Int32"
+    ],
+    [
+     "sack_yards_lost",
+     "Int32"
+    ],
+    [
+     "sack_fumbles",
+     "Int32"
+    ],
+    [
+     "sack_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "passing_air_yards",
+     "Int32"
+    ],
+    [
+     "passing_yards_after_catch",
+     "Int32"
+    ],
+    [
+     "passing_first_downs",
+     "Int32"
+    ],
+    [
+     "passing_epa",
+     "Float64"
+    ],
+    [
+     "passing_cpoe",
+     "Float64"
+    ],
+    [
+     "passing_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "passing_10",
+     "Int32"
+    ],
+    [
+     "passing_16",
+     "Int32"
+    ],
+    [
+     "passing_20",
+     "Int32"
+    ],
+    [
+     "passing_40",
+     "Int32"
+    ],
+    [
+     "carries",
+     "Int32"
+    ],
+    [
+     "rushing_yards",
+     "Int32"
+    ],
+    [
+     "rushing_tds",
+     "Int32"
+    ],
+    [
+     "rushing_fumbles",
+     "Int32"
+    ],
+    [
+     "rushing_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "rushing_first_downs",
+     "Int32"
+    ],
+    [
+     "rushing_epa",
+     "Float64"
+    ],
+    [
+     "rushing_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "rushing_10",
+     "Int32"
+    ],
+    [
+     "rushing_12",
+     "Int32"
+    ],
+    [
+     "rushing_20",
+     "Int32"
+    ],
+    [
+     "rushing_40",
+     "Int32"
+    ],
+    [
+     "receptions",
+     "Int32"
+    ],
+    [
+     "targets",
+     "Int32"
+    ],
+    [
+     "receiving_yards",
+     "Int32"
+    ],
+    [
+     "receiving_tds",
+     "Int32"
+    ],
+    [
+     "receiving_fumbles",
+     "Int32"
+    ],
+    [
+     "receiving_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "receiving_air_yards",
+     "Int32"
+    ],
+    [
+     "receiving_yards_after_catch",
+     "Int32"
+    ],
+    [
+     "receiving_first_downs",
+     "Int32"
+    ],
+    [
+     "receiving_epa",
+     "Float64"
+    ],
+    [
+     "receiving_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "receiving_10",
+     "Int32"
+    ],
+    [
+     "receiving_16",
+     "Int32"
+    ],
+    [
+     "receiving_20",
+     "Int32"
+    ],
+    [
+     "receiving_40",
+     "Int32"
+    ],
+    [
+     "special_teams_tds",
+     "Int32"
+    ],
+    [
+     "def_tackles_solo",
+     "Int32"
+    ],
+    [
+     "def_tackles_with_assist",
+     "Int32"
+    ],
+    [
+     "def_tackle_assists",
+     "Int32"
+    ],
+    [
+     "def_tackles_for_loss",
+     "Int32"
+    ],
+    [
+     "def_tackles_for_loss_yards",
+     "Int32"
+    ],
+    [
+     "def_fumbles_forced",
+     "Int32"
+    ],
+    [
+     "def_sacks",
+     "Float64"
+    ],
+    [
+     "def_sack_yards",
+     "Float64"
+    ],
+    [
+     "def_qb_hits",
+     "Int32"
+    ],
+    [
+     "def_interceptions",
+     "Int32"
+    ],
+    [
+     "def_interception_yards",
+     "Int32"
+    ],
+    [
+     "def_pass_defended",
+     "Int32"
+    ],
+    [
+     "def_tds",
+     "Int32"
+    ],
+    [
+     "def_fumbles",
+     "Int32"
+    ],
+    [
+     "def_safeties",
+     "Int32"
+    ],
+    [
+     "def_punt_blocks",
+     "Int32"
+    ],
+    [
+     "def_pat_blocks",
+     "Int32"
+    ],
+    [
+     "def_fg_blocks",
+     "Int32"
+    ],
+    [
+     "def_2pt_atts",
+     "Int32"
+    ],
+    [
+     "def_2pt_made",
+     "Int32"
+    ],
+    [
+     "misc_yards",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_own",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_yards_own",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_opp",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_yards_opp",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_tds",
+     "Int32"
+    ],
+    [
+     "penalties",
+     "Int32"
+    ],
+    [
+     "penalty_yards",
+     "Int32"
+    ],
+    [
+     "timeouts",
+     "Int32"
+    ],
+    [
+     "fumbles_forced_by_opp",
+     "Int32"
+    ],
+    [
+     "fumbles_not_forced",
+     "Int32"
+    ],
+    [
+     "fumbles_out_of_bounds",
+     "Int32"
+    ],
+    [
+     "fumbles_total",
+     "Int32"
+    ],
+    [
+     "fumbles_lost_total",
+     "Int32"
+    ],
+    [
+     "punt_returns",
+     "Int32"
+    ],
+    [
+     "punt_return_yards",
+     "Int32"
+    ],
+    [
+     "kickoff_returns",
+     "Int32"
+    ],
+    [
+     "kickoff_return_yards",
+     "Int32"
+    ],
+    [
+     "fg_made",
+     "Int32"
+    ],
+    [
+     "fg_att",
+     "Int32"
+    ],
+    [
+     "fg_missed",
+     "Int32"
+    ],
+    [
+     "fg_blocked",
+     "Int32"
+    ],
+    [
+     "fg_long",
+     "Int32"
+    ],
+    [
+     "fg_pct",
+     "Float64"
+    ],
+    [
+     "fg_made_0_19",
+     "Int32"
+    ],
+    [
+     "fg_made_20_29",
+     "Int32"
+    ],
+    [
+     "fg_made_30_39",
+     "Int32"
+    ],
+    [
+     "fg_made_40_49",
+     "Int32"
+    ],
+    [
+     "fg_made_50_59",
+     "Int32"
+    ],
+    [
+     "fg_made_60_",
+     "Int32"
+    ],
+    [
+     "fg_missed_0_19",
+     "Int32"
+    ],
+    [
+     "fg_missed_20_29",
+     "Int32"
+    ],
+    [
+     "fg_missed_30_39",
+     "Int32"
+    ],
+    [
+     "fg_missed_40_49",
+     "Int32"
+    ],
+    [
+     "fg_missed_50_59",
+     "Int32"
+    ],
+    [
+     "fg_missed_60_",
+     "Int32"
+    ],
+    [
+     "fg_made_list",
+     "String"
+    ],
+    [
+     "fg_missed_list",
+     "String"
+    ],
+    [
+     "fg_blocked_list",
+     "String"
+    ],
+    [
+     "fg_made_distance",
+     "Int32"
+    ],
+    [
+     "fg_missed_distance",
+     "Int32"
+    ],
+    [
+     "fg_blocked_distance",
+     "Int32"
+    ],
+    [
+     "pat_made",
+     "Int32"
+    ],
+    [
+     "pat_att",
+     "Int32"
+    ],
+    [
+     "pat_missed",
+     "Int32"
+    ],
+    [
+     "pat_blocked",
+     "Int32"
+    ],
+    [
+     "pat_pct",
+     "Float64"
+    ],
+    [
+     "gwfg_made",
+     "Int32"
+    ],
+    [
+     "gwfg_att",
+     "Int32"
+    ],
+    [
+     "gwfg_missed",
+     "Int32"
+    ],
+    [
+     "gwfg_blocked",
+     "Int32"
+    ],
+    [
+     "gwfg_distance_list",
+     "String"
+    ],
+    [
+     "pt_att",
+     "Int32"
+    ],
+    [
+     "pt_blocked",
+     "Int32"
+    ],
+    [
+     "pt_long",
+     "Int32"
+    ],
+    [
+     "pt_yards",
+     "Int32"
+    ],
+    [
+     "pt_inside_20",
+     "Int32"
+    ],
+    [
+     "pt_out_of_bounds",
+     "Int32"
+    ],
+    [
+     "pt_downed",
+     "Int32"
+    ],
+    [
+     "pt_touchback",
+     "Int32"
+    ],
+    [
+     "pt_fair_caught",
+     "Int32"
+    ],
+    [
+     "pt_returned",
+     "Int32"
+    ],
+    [
+     "pt_return_yards",
+     "Int32"
+    ],
+    [
+     "pt_return_tds",
+     "Int32"
+    ],
+    [
+     "pt_net_yards",
+     "Int32"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "team": "ARI",
+    "season_type": "REG",
+    "games": 15,
+    "completions": 330,
+    "attempts": 531,
+    "passing_yards": 3259,
+    "passing_tds": 21,
+    "passing_interceptions": 19,
+    "sacks_suffered": 40,
+    "sack_yards_lost": -239,
+    "sack_fumbles": 3,
+    "sack_fumbles_lost": 1,
+    "passing_air_yards": 4124,
+    "passing_yards_after_catch": 1441,
+    "passing_first_downs": 160,
+    "passing_epa": -53.06662694333518,
+    "passing_cpoe": -2.0997856074245647,
+    "passing_2pt_conversions": 0,
+    "passing_10": 120,
+    "passing_16": 56,
+    "passing_20": 36,
+    "passing_40": 3,
+    "carries": 383,
+    "rushing_yards": 1600,
+    "rushing_tds": 6,
+    "rushing_fumbles": 4,
+    "rushing_fumbles_lost": 2,
+    "rushing_first_downs": 89,
+    "rushing_epa": -19.635821366526315,
+    "rushing_2pt_conversions": 0,
+    "rushing_10": 27,
+    "rushing_12": 21,
+    "rushing_20": 7,
+    "rushing_40": 2,
+    "receptions": 330,
+    "targets": 512,
+    "receiving_yards": 3259,
+    "receiving_tds": 21,
+    "receiving_fumbles": 4,
+    "receiving_fumbles_lost": 2,
+    "receiving_air_yards": 4124,
+    "receiving_yards_after_catch": 1441,
+    "receiving_first_downs": 160,
+    "receiving_epa": 5.921802936290314,
+    "receiving_2pt_conversions": 0,
+    "receiving_10": 120,
+    "receiving_16": 56,
+    "receiving_20": 36,
+    "receiving_40": 3,
+    "special_teams_tds": 0,
+    "def_tackles_solo": 517,
+    "def_tackles_with_assist": 14,
+    "def_tackle_assists": 542,
+    "def_tackles_for_loss": 71,
+    "def_tackles_for_loss_yards": 302,
+    "def_fumbles_forced": 12,
+    "def_sacks": 28.0,
+    "def_sack_yards": 211.0,
+    "def_qb_hits": 68,
+    "def_interceptions": 8,
+    "def_interception_yards": 29,
+    "def_pass_defended": 57,
+    "def_tds": 0,
+    "def_fumbles": 0,
+    "def_safeties": 0,
+    "def_punt_blocks": 1,
+    "def_pat_blocks": 0,
+    "def_fg_blocks": 1,
+    "def_2pt_atts": 1,
+    "def_2pt_made": 0,
+    "misc_yards": 20,
+    "fumble_recovery_own": 6,
+    "fumble_recovery_yards_own": -4,
+    "fumble_recovery_opp": 8,
+    "fumble_recovery_yards_opp": 0,
+    "fumble_recovery_tds": 0,
+    "penalties": 95,
+    "penalty_yards": 828,
+    "timeouts": 58,
+    "fumbles_forced_by_opp": 11,
+    "fumbles_not_forced": 3,
+    "fumbles_out_of_bounds": 1,
+    "fumbles_total": 14,
+    "fumbles_lost_total": 7,
+    "punt_returns": 18,
+    "punt_return_yards": 145,
+    "kickoff_returns": 76,
+    "kickoff_return_yards": 1961,
+    "fg_made": 30,
+    "fg_att": 33,
+    "fg_missed": 2,
+    "fg_blocked": 1,
+    "fg_long": 62,
+    "fg_pct": 0.9090909090909091,
+    "fg_made_0_19": 0,
+    "fg_made_20_29": 8,
+    "fg_made_30_39": 9,
+    "fg_made_40_49": 10,
+    "fg_made_50_59": 1,
+    "fg_made_60_": 2,
+    "fg_missed_0_19": 0,
+    "fg_missed_20_29": 0,
+    "fg_missed_30_39": 0,
+    "fg_missed_40_49": 0,
+    "fg_missed_50_59": 2,
+    "fg_missed_60_": 0,
+    "fg_made_list": "27;44;34;49;26;41;49;60;34;30;22;38;27;43;30;26;41;37;42;28;49;49;28;30;49;35;32;29;54;62",
+    "fg_missed_list": "54;53",
+    "fg_blocked_list": "22",
+    "fg_made_distance": 1145,
+    "fg_missed_distance": 107,
+    "fg_blocked_distance": 22,
+    "pat_made": 25,
+    "pat_att": 26,
+    "pat_missed": 1,
+    "pat_blocked": 0,
+    "pat_pct": 0.9615384615384616,
+    "gwfg_made": 2,
+    "gwfg_att": 2,
+    "gwfg_missed": 0,
+    "gwfg_blocked": 0,
+    "gwfg_distance_list": "43;42",
+    "pt_att": 64,
+    "pt_blocked": 0,
+    "pt_long": 63,
+    "pt_yards": 2860,
+    "pt_inside_20": 25,
+    "pt_out_of_bounds": 5,
+    "pt_downed": 7,
+    "pt_touchback": 4,
+    "pt_fair_caught": 20,
+    "pt_returned": 28,
+    "pt_return_yards": 218,
+    "pt_return_tds": 0,
+    "pt_net_yards": 2562
+   },
+   "nflverse_metadata": "{'nflverse_nflfastR_version': '7.0.0.9003', 'nflverse_timestamp': '2026-12-31 05"
+  },
+  "player_stats": {
+   "n_rows": 16610,
+   "n_columns": 150,
+   "columns": [
+    [
+     "player_id",
+     "String"
+    ],
+    [
+     "player_name",
+     "String"
+    ],
+    [
+     "player_display_name",
+     "String"
+    ],
+    [
+     "position",
+     "String"
+    ],
+    [
+     "position_group",
+     "String"
+    ],
+    [
+     "headshot_url",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "opponent_team",
+     "String"
+    ],
+    [
+     "completions",
+     "Int32"
+    ],
+    [
+     "attempts",
+     "Int32"
+    ],
+    [
+     "passing_yards",
+     "Int32"
+    ],
+    [
+     "passing_tds",
+     "Int32"
+    ],
+    [
+     "passing_interceptions",
+     "Int32"
+    ],
+    [
+     "sacks_suffered",
+     "Int32"
+    ],
+    [
+     "sack_yards_lost",
+     "Int32"
+    ],
+    [
+     "sack_fumbles",
+     "Int32"
+    ],
+    [
+     "sack_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "passing_air_yards",
+     "Int32"
+    ],
+    [
+     "passing_yards_after_catch",
+     "Int32"
+    ],
+    [
+     "passing_first_downs",
+     "Int32"
+    ],
+    [
+     "passing_epa",
+     "Float64"
+    ],
+    [
+     "passing_cpoe",
+     "Float64"
+    ],
+    [
+     "passing_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "pacr",
+     "Float64"
+    ],
+    [
+     "passing_10",
+     "Int32"
+    ],
+    [
+     "passing_16",
+     "Int32"
+    ],
+    [
+     "passing_20",
+     "Int32"
+    ],
+    [
+     "passing_40",
+     "Int32"
+    ],
+    [
+     "carries",
+     "Int32"
+    ],
+    [
+     "rushing_yards",
+     "Int32"
+    ],
+    [
+     "rushing_tds",
+     "Int32"
+    ],
+    [
+     "rushing_fumbles",
+     "Int32"
+    ],
+    [
+     "rushing_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "rushing_first_downs",
+     "Int32"
+    ],
+    [
+     "rushing_epa",
+     "Float64"
+    ],
+    [
+     "rushing_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "rushing_10",
+     "Int32"
+    ],
+    [
+     "rushing_12",
+     "Int32"
+    ],
+    [
+     "rushing_20",
+     "Int32"
+    ],
+    [
+     "rushing_40",
+     "Int32"
+    ],
+    [
+     "receptions",
+     "Int32"
+    ],
+    [
+     "targets",
+     "Int32"
+    ],
+    [
+     "receiving_yards",
+     "Int32"
+    ],
+    [
+     "receiving_tds",
+     "Int32"
+    ],
+    [
+     "receiving_fumbles",
+     "Int32"
+    ],
+    [
+     "receiving_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "receiving_air_yards",
+     "Int32"
+    ],
+    [
+     "receiving_yards_after_catch",
+     "Int32"
+    ],
+    [
+     "receiving_first_downs",
+     "Int32"
+    ],
+    [
+     "receiving_epa",
+     "Float64"
+    ],
+    [
+     "receiving_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "receiving_10",
+     "Int32"
+    ],
+    [
+     "receiving_16",
+     "Int32"
+    ],
+    [
+     "receiving_20",
+     "Int32"
+    ],
+    [
+     "receiving_40",
+     "Int32"
+    ],
+    [
+     "racr",
+     "Float64"
+    ],
+    [
+     "target_share",
+     "Float64"
+    ],
+    [
+     "air_yards_share",
+     "Float64"
+    ],
+    [
+     "wopr",
+     "Float64"
+    ],
+    [
+     "special_teams_tds",
+     "Int32"
+    ],
+    [
+     "def_tackles_solo",
+     "Int32"
+    ],
+    [
+     "def_tackles_with_assist",
+     "Int32"
+    ],
+    [
+     "def_tackle_assists",
+     "Int32"
+    ],
+    [
+     "def_tackles_for_loss",
+     "Int32"
+    ],
+    [
+     "def_tackles_for_loss_yards",
+     "Int32"
+    ],
+    [
+     "def_fumbles_forced",
+     "Int32"
+    ],
+    [
+     "def_sacks",
+     "Float64"
+    ],
+    [
+     "def_sack_yards",
+     "Float64"
+    ],
+    [
+     "def_qb_hits",
+     "Int32"
+    ],
+    [
+     "def_interceptions",
+     "Int32"
+    ],
+    [
+     "def_interception_yards",
+     "Int32"
+    ],
+    [
+     "def_pass_defended",
+     "Int32"
+    ],
+    [
+     "def_tds",
+     "Int32"
+    ],
+    [
+     "def_fumbles",
+     "Int32"
+    ],
+    [
+     "def_safeties",
+     "Int32"
+    ],
+    [
+     "def_punt_blocks",
+     "Int32"
+    ],
+    [
+     "def_pat_blocks",
+     "Int32"
+    ],
+    [
+     "def_fg_blocks",
+     "Int32"
+    ],
+    [
+     "def_2pt_atts",
+     "Int32"
+    ],
+    [
+     "def_2pt_made",
+     "Int32"
+    ],
+    [
+     "misc_yards",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_own",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_yards_own",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_opp",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_yards_opp",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_tds",
+     "Int32"
+    ],
+    [
+     "penalties",
+     "Int32"
+    ],
+    [
+     "penalty_yards",
+     "Int32"
+    ],
+    [
+     "fumbles_forced_by_opp",
+     "Int32"
+    ],
+    [
+     "fumbles_not_forced",
+     "Int32"
+    ],
+    [
+     "fumbles_out_of_bounds",
+     "Int32"
+    ],
+    [
+     "fumbles_total",
+     "Int32"
+    ],
+    [
+     "fumbles_lost_total",
+     "Int32"
+    ],
+    [
+     "punt_returns",
+     "Int32"
+    ],
+    [
+     "punt_return_yards",
+     "Int32"
+    ],
+    [
+     "kickoff_returns",
+     "Int32"
+    ],
+    [
+     "kickoff_return_yards",
+     "Int32"
+    ],
+    [
+     "fg_made",
+     "Int32"
+    ],
+    [
+     "fg_att",
+     "Int32"
+    ],
+    [
+     "fg_missed",
+     "Int32"
+    ],
+    [
+     "fg_blocked",
+     "Int32"
+    ],
+    [
+     "fg_long",
+     "Int32"
+    ],
+    [
+     "fg_pct",
+     "Float64"
+    ],
+    [
+     "fg_made_0_19",
+     "Int32"
+    ],
+    [
+     "fg_made_20_29",
+     "Int32"
+    ],
+    [
+     "fg_made_30_39",
+     "Int32"
+    ],
+    [
+     "fg_made_40_49",
+     "Int32"
+    ],
+    [
+     "fg_made_50_59",
+     "Int32"
+    ],
+    [
+     "fg_made_60_",
+     "Int32"
+    ],
+    [
+     "fg_missed_0_19",
+     "Int32"
+    ],
+    [
+     "fg_missed_20_29",
+     "Int32"
+    ],
+    [
+     "fg_missed_30_39",
+     "Int32"
+    ],
+    [
+     "fg_missed_40_49",
+     "Int32"
+    ],
+    [
+     "fg_missed_50_59",
+     "Int32"
+    ],
+    [
+     "fg_missed_60_",
+     "Int32"
+    ],
+    [
+     "fg_made_list",
+     "String"
+    ],
+    [
+     "fg_missed_list",
+     "String"
+    ],
+    [
+     "fg_blocked_list",
+     "String"
+    ],
+    [
+     "fg_made_distance",
+     "Int32"
+    ],
+    [
+     "fg_missed_distance",
+     "Int32"
+    ],
+    [
+     "fg_blocked_distance",
+     "Int32"
+    ],
+    [
+     "pat_made",
+     "Int32"
+    ],
+    [
+     "pat_att",
+     "Int32"
+    ],
+    [
+     "pat_missed",
+     "Int32"
+    ],
+    [
+     "pat_blocked",
+     "Int32"
+    ],
+    [
+     "pat_pct",
+     "Float64"
+    ],
+    [
+     "gwfg_made",
+     "Int32"
+    ],
+    [
+     "gwfg_att",
+     "Int32"
+    ],
+    [
+     "gwfg_missed",
+     "Int32"
+    ],
+    [
+     "gwfg_blocked",
+     "Int32"
+    ],
+    [
+     "gwfg_distance",
+     "Int32"
+    ],
+    [
+     "pt_att",
+     "Int32"
+    ],
+    [
+     "pt_blocked",
+     "Int32"
+    ],
+    [
+     "pt_long",
+     "Int32"
+    ],
+    [
+     "pt_yards",
+     "Int32"
+    ],
+    [
+     "pt_inside_20",
+     "Int32"
+    ],
+    [
+     "pt_out_of_bounds",
+     "Int32"
+    ],
+    [
+     "pt_downed",
+     "Int32"
+    ],
+    [
+     "pt_touchback",
+     "Int32"
+    ],
+    [
+     "pt_fair_caught",
+     "Int32"
+    ],
+    [
+     "pt_returned",
+     "Int32"
+    ],
+    [
+     "pt_return_yards",
+     "Int32"
+    ],
+    [
+     "pt_return_tds",
+     "Int32"
+    ],
+    [
+     "pt_net_yards",
+     "Int32"
+    ],
+    [
+     "fantasy_points",
+     "Float64"
+    ],
+    [
+     "fantasy_points_ppr",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "player_id": "00-0023459",
+    "player_name": "A.Rodgers",
+    "player_display_name": "Aaron Rodgers",
+    "position": "QB",
+    "position_group": "QB",
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dypvakakxhccxs67tb0y",
+    "season": 2026,
+    "week": 1,
+    "season_type": "REG",
+    "game_id": "2026_01_ATL_PIT",
+    "team": "PIT",
+    "opponent_team": "ATL",
+    "completions": 24,
+    "attempts": 40,
+    "passing_yards": 221,
+    "passing_tds": 1,
+    "passing_interceptions": 0,
+    "sacks_suffered": 2,
+    "sack_yards_lost": -15,
+    "sack_fumbles": 0,
+    "sack_fumbles_lost": 0,
+    "passing_air_yards": 401,
+    "passing_yards_after_catch": 121,
+    "passing_first_downs": 10,
+    "passing_epa": -6.308095158248183,
+    "passing_cpoe": 1.141784360279908,
+    "passing_2pt_conversions": 0,
+    "pacr": 0.5511221945137157,
+    "passing_10": 9,
+    "passing_16": 5,
+    "passing_20": 3,
+    "passing_40": 0,
+    "carries": 3,
+    "rushing_yards": -3,
+    "rushing_tds": 0,
+    "rushing_fumbles": 0,
+    "rushing_fumbles_lost": 0,
+    "rushing_first_downs": 0,
+    "rushing_epa": -1.1673206260155538,
+    "rushing_2pt_conversions": 0,
+    "rushing_10": 0,
+    "rushing_12": 0,
+    "rushing_20": 0,
+    "rushing_40": 0,
+    "receptions": 0,
+    "targets": 0,
+    "receiving_yards": 0,
+    "receiving_tds": 0,
+    "receiving_fumbles": 0,
+    "receiving_fumbles_lost": 0,
+    "receiving_air_yards": 0,
+    "receiving_yards_after_catch": 0,
+    "receiving_first_downs": 0,
+    "receiving_epa": null,
+    "receiving_2pt_conversions": 0,
+    "receiving_10": 0,
+    "receiving_16": 0,
+    "receiving_20": 0,
+    "receiving_40": 0,
+    "racr": null,
+    "target_share": 0.0,
+    "air_yards_share": 0.0,
+    "wopr": 0.0,
+    "special_teams_tds": 0,
+    "def_tackles_solo": 0,
+    "def_tackles_with_assist": 0,
+    "def_tackle_assists": 0,
+    "def_tackles_for_loss": 0,
+    "def_tackles_for_loss_yards": 0,
+    "def_fumbles_forced": 0,
+    "def_sacks": 0.0,
+    "def_sack_yards": 0.0,
+    "def_qb_hits": 0,
+    "def_interceptions": 0,
+    "def_interception_yards": 0,
+    "def_pass_defended": 0,
+    "def_tds": 0,
+    "def_fumbles": 0,
+    "def_safeties": 0,
+    "def_punt_blocks": 0,
+    "def_pat_blocks": 0,
+    "def_fg_blocks": 0,
+    "def_2pt_atts": 0,
+    "def_2pt_made": 0,
+    "misc_yards": 0,
+    "fumble_recovery_own": 0,
+    "fumble_recovery_yards_own": 0,
+    "fumble_recovery_opp": 0,
+    "fumble_recovery_yards_opp": 0,
+    "fumble_recovery_tds": 0,
+    "penalties": 0,
+    "penalty_yards": 0,
+    "fumbles_forced_by_opp": 0,
+    "fumbles_not_forced": 0,
+    "fumbles_out_of_bounds": 0,
+    "fumbles_total": 0,
+    "fumbles_lost_total": 0,
+    "punt_returns": 0,
+    "punt_return_yards": 0,
+    "kickoff_returns": 0,
+    "kickoff_return_yards": 0,
+    "fg_made": 0,
+    "fg_att": 0,
+    "fg_missed": 0,
+    "fg_blocked": 0,
+    "fg_long": null,
+    "fg_pct": null,
+    "fg_made_0_19": 0,
+    "fg_made_20_29": 0,
+    "fg_made_30_39": 0,
+    "fg_made_40_49": 0,
+    "fg_made_50_59": 0,
+    "fg_made_60_": 0,
+    "fg_missed_0_19": 0,
+    "fg_missed_20_29": 0,
+    "fg_missed_30_39": 0,
+    "fg_missed_40_49": 0,
+    "fg_missed_50_59": 0,
+    "fg_missed_60_": 0,
+    "fg_made_list": null,
+    "fg_missed_list": null,
+    "fg_blocked_list": null,
+    "fg_made_distance": 0,
+    "fg_missed_distance": 0,
+    "fg_blocked_distance": 0,
+    "pat_made": 0,
+    "pat_att": 0,
+    "pat_missed": 0,
+    "pat_blocked": 0,
+    "pat_pct": null,
+    "gwfg_made": 0,
+    "gwfg_att": 0,
+    "gwfg_missed": 0,
+    "gwfg_blocked": 0,
+    "gwfg_distance": 0,
+    "pt_att": 0,
+    "pt_blocked": 0,
+    "pt_long": null,
+    "pt_yards": 0,
+    "pt_inside_20": 0,
+    "pt_out_of_bounds": 0,
+    "pt_downed": 0,
+    "pt_touchback": 0,
+    "pt_fair_caught": 0,
+    "pt_returned": 0,
+    "pt_return_yards": 0,
+    "pt_return_tds": 0,
+    "pt_net_yards": 0,
+    "fantasy_points": 12.54,
+    "fantasy_points_ppr": 12.54
+   },
+   "nflverse_metadata": "{'nflverse_nflfastR_version': '7.0.0.9003', 'nflverse_timestamp': '2026-12-31 05"
+  },
+  "player_stats_reg": {
+   "n_rows": 1977,
+   "n_columns": 148,
+   "columns": [
+    [
+     "player_id",
+     "String"
+    ],
+    [
+     "player_name",
+     "String"
+    ],
+    [
+     "player_display_name",
+     "String"
+    ],
+    [
+     "position",
+     "String"
+    ],
+    [
+     "position_group",
+     "String"
+    ],
+    [
+     "headshot_url",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "recent_team",
+     "String"
+    ],
+    [
+     "games",
+     "Int32"
+    ],
+    [
+     "completions",
+     "Int32"
+    ],
+    [
+     "attempts",
+     "Int32"
+    ],
+    [
+     "passing_yards",
+     "Int32"
+    ],
+    [
+     "passing_tds",
+     "Int32"
+    ],
+    [
+     "passing_interceptions",
+     "Int32"
+    ],
+    [
+     "sacks_suffered",
+     "Int32"
+    ],
+    [
+     "sack_yards_lost",
+     "Int32"
+    ],
+    [
+     "sack_fumbles",
+     "Int32"
+    ],
+    [
+     "sack_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "passing_air_yards",
+     "Int32"
+    ],
+    [
+     "passing_yards_after_catch",
+     "Int32"
+    ],
+    [
+     "passing_first_downs",
+     "Int32"
+    ],
+    [
+     "passing_epa",
+     "Float64"
+    ],
+    [
+     "passing_cpoe",
+     "Float64"
+    ],
+    [
+     "passing_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "pacr",
+     "Float64"
+    ],
+    [
+     "passing_10",
+     "Int32"
+    ],
+    [
+     "passing_16",
+     "Int32"
+    ],
+    [
+     "passing_20",
+     "Int32"
+    ],
+    [
+     "passing_40",
+     "Int32"
+    ],
+    [
+     "carries",
+     "Int32"
+    ],
+    [
+     "rushing_yards",
+     "Int32"
+    ],
+    [
+     "rushing_tds",
+     "Int32"
+    ],
+    [
+     "rushing_fumbles",
+     "Int32"
+    ],
+    [
+     "rushing_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "rushing_first_downs",
+     "Int32"
+    ],
+    [
+     "rushing_epa",
+     "Float64"
+    ],
+    [
+     "rushing_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "rushing_10",
+     "Int32"
+    ],
+    [
+     "rushing_12",
+     "Int32"
+    ],
+    [
+     "rushing_20",
+     "Int32"
+    ],
+    [
+     "rushing_40",
+     "Int32"
+    ],
+    [
+     "receptions",
+     "Int32"
+    ],
+    [
+     "targets",
+     "Int32"
+    ],
+    [
+     "receiving_yards",
+     "Int32"
+    ],
+    [
+     "receiving_tds",
+     "Int32"
+    ],
+    [
+     "receiving_fumbles",
+     "Int32"
+    ],
+    [
+     "receiving_fumbles_lost",
+     "Int32"
+    ],
+    [
+     "receiving_air_yards",
+     "Int32"
+    ],
+    [
+     "receiving_yards_after_catch",
+     "Int32"
+    ],
+    [
+     "receiving_first_downs",
+     "Int32"
+    ],
+    [
+     "receiving_epa",
+     "Float64"
+    ],
+    [
+     "receiving_2pt_conversions",
+     "Int32"
+    ],
+    [
+     "receiving_10",
+     "Int32"
+    ],
+    [
+     "receiving_16",
+     "Int32"
+    ],
+    [
+     "receiving_20",
+     "Int32"
+    ],
+    [
+     "receiving_40",
+     "Int32"
+    ],
+    [
+     "racr",
+     "Float64"
+    ],
+    [
+     "target_share",
+     "Float64"
+    ],
+    [
+     "air_yards_share",
+     "Float64"
+    ],
+    [
+     "wopr",
+     "Float64"
+    ],
+    [
+     "special_teams_tds",
+     "Int32"
+    ],
+    [
+     "def_tackles_solo",
+     "Int32"
+    ],
+    [
+     "def_tackles_with_assist",
+     "Int32"
+    ],
+    [
+     "def_tackle_assists",
+     "Int32"
+    ],
+    [
+     "def_tackles_for_loss",
+     "Int32"
+    ],
+    [
+     "def_tackles_for_loss_yards",
+     "Int32"
+    ],
+    [
+     "def_fumbles_forced",
+     "Int32"
+    ],
+    [
+     "def_sacks",
+     "Float64"
+    ],
+    [
+     "def_sack_yards",
+     "Float64"
+    ],
+    [
+     "def_qb_hits",
+     "Int32"
+    ],
+    [
+     "def_interceptions",
+     "Int32"
+    ],
+    [
+     "def_interception_yards",
+     "Int32"
+    ],
+    [
+     "def_pass_defended",
+     "Int32"
+    ],
+    [
+     "def_tds",
+     "Int32"
+    ],
+    [
+     "def_fumbles",
+     "Int32"
+    ],
+    [
+     "def_safeties",
+     "Int32"
+    ],
+    [
+     "def_punt_blocks",
+     "Int32"
+    ],
+    [
+     "def_pat_blocks",
+     "Int32"
+    ],
+    [
+     "def_fg_blocks",
+     "Int32"
+    ],
+    [
+     "def_2pt_atts",
+     "Int32"
+    ],
+    [
+     "def_2pt_made",
+     "Int32"
+    ],
+    [
+     "misc_yards",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_own",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_yards_own",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_opp",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_yards_opp",
+     "Int32"
+    ],
+    [
+     "fumble_recovery_tds",
+     "Int32"
+    ],
+    [
+     "penalties",
+     "Int32"
+    ],
+    [
+     "penalty_yards",
+     "Int32"
+    ],
+    [
+     "fumbles_forced_by_opp",
+     "Int32"
+    ],
+    [
+     "fumbles_not_forced",
+     "Int32"
+    ],
+    [
+     "fumbles_out_of_bounds",
+     "Int32"
+    ],
+    [
+     "fumbles_total",
+     "Int32"
+    ],
+    [
+     "fumbles_lost_total",
+     "Int32"
+    ],
+    [
+     "punt_returns",
+     "Int32"
+    ],
+    [
+     "punt_return_yards",
+     "Int32"
+    ],
+    [
+     "kickoff_returns",
+     "Int32"
+    ],
+    [
+     "kickoff_return_yards",
+     "Int32"
+    ],
+    [
+     "fg_made",
+     "Int32"
+    ],
+    [
+     "fg_att",
+     "Int32"
+    ],
+    [
+     "fg_missed",
+     "Int32"
+    ],
+    [
+     "fg_blocked",
+     "Int32"
+    ],
+    [
+     "fg_long",
+     "Int32"
+    ],
+    [
+     "fg_pct",
+     "Float64"
+    ],
+    [
+     "fg_made_0_19",
+     "Int32"
+    ],
+    [
+     "fg_made_20_29",
+     "Int32"
+    ],
+    [
+     "fg_made_30_39",
+     "Int32"
+    ],
+    [
+     "fg_made_40_49",
+     "Int32"
+    ],
+    [
+     "fg_made_50_59",
+     "Int32"
+    ],
+    [
+     "fg_made_60_",
+     "Int32"
+    ],
+    [
+     "fg_missed_0_19",
+     "Int32"
+    ],
+    [
+     "fg_missed_20_29",
+     "Int32"
+    ],
+    [
+     "fg_missed_30_39",
+     "Int32"
+    ],
+    [
+     "fg_missed_40_49",
+     "Int32"
+    ],
+    [
+     "fg_missed_50_59",
+     "Int32"
+    ],
+    [
+     "fg_missed_60_",
+     "Int32"
+    ],
+    [
+     "fg_made_list",
+     "String"
+    ],
+    [
+     "fg_missed_list",
+     "String"
+    ],
+    [
+     "fg_blocked_list",
+     "String"
+    ],
+    [
+     "fg_made_distance",
+     "Int32"
+    ],
+    [
+     "fg_missed_distance",
+     "Int32"
+    ],
+    [
+     "fg_blocked_distance",
+     "Int32"
+    ],
+    [
+     "pat_made",
+     "Int32"
+    ],
+    [
+     "pat_att",
+     "Int32"
+    ],
+    [
+     "pat_missed",
+     "Int32"
+    ],
+    [
+     "pat_blocked",
+     "Int32"
+    ],
+    [
+     "pat_pct",
+     "Float64"
+    ],
+    [
+     "gwfg_made",
+     "Int32"
+    ],
+    [
+     "gwfg_att",
+     "Int32"
+    ],
+    [
+     "gwfg_missed",
+     "Int32"
+    ],
+    [
+     "gwfg_blocked",
+     "Int32"
+    ],
+    [
+     "gwfg_distance_list",
+     "String"
+    ],
+    [
+     "pt_att",
+     "Int32"
+    ],
+    [
+     "pt_blocked",
+     "Int32"
+    ],
+    [
+     "pt_long",
+     "Int32"
+    ],
+    [
+     "pt_yards",
+     "Int32"
+    ],
+    [
+     "pt_inside_20",
+     "Int32"
+    ],
+    [
+     "pt_out_of_bounds",
+     "Int32"
+    ],
+    [
+     "pt_downed",
+     "Int32"
+    ],
+    [
+     "pt_touchback",
+     "Int32"
+    ],
+    [
+     "pt_fair_caught",
+     "Int32"
+    ],
+    [
+     "pt_returned",
+     "Int32"
+    ],
+    [
+     "pt_return_yards",
+     "Int32"
+    ],
+    [
+     "pt_return_tds",
+     "Int32"
+    ],
+    [
+     "pt_net_yards",
+     "Int32"
+    ],
+    [
+     "fantasy_points",
+     "Float64"
+    ],
+    [
+     "fantasy_points_ppr",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "player_id": "00-0023459",
+    "player_name": "A.Rodgers",
+    "player_display_name": "Aaron Rodgers",
+    "position": "QB",
+    "position_group": "QB",
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dypvakakxhccxs67tb0y",
+    "season": 2026,
+    "season_type": "REG",
+    "recent_team": "PIT",
+    "games": 10,
+    "completions": 220,
+    "attempts": 361,
+    "passing_yards": 2241,
+    "passing_tds": 16,
+    "passing_interceptions": 6,
+    "sacks_suffered": 31,
+    "sack_yards_lost": -257,
+    "sack_fumbles": 2,
+    "sack_fumbles_lost": 1,
+    "passing_air_yards": 2639,
+    "passing_yards_after_catch": 1365,
+    "passing_first_downs": 99,
+    "passing_epa": -22.01111568408786,
+    "passing_cpoe": -1.611841909055199,
+    "passing_2pt_conversions": 1,
+    "pacr": 0.8491852974611596,
+    "passing_10": 80,
+    "passing_16": 41,
+    "passing_20": 29,
+    "passing_40": 6,
+    "carries": 19,
+    "rushing_yards": 51,
+    "rushing_tds": 0,
+    "rushing_fumbles": 1,
+    "rushing_fumbles_lost": 0,
+    "rushing_first_downs": 5,
+    "rushing_epa": -2.4438136968001634,
+    "rushing_2pt_conversions": 1,
+    "rushing_10": 2,
+    "rushing_12": 2,
+    "rushing_20": 0,
+    "rushing_40": 0,
+    "receptions": 0,
+    "targets": 0,
+    "receiving_yards": 0,
+    "receiving_tds": 0,
+    "receiving_fumbles": 0,
+    "receiving_fumbles_lost": 0,
+    "receiving_air_yards": 0,
+    "receiving_yards_after_catch": 0,
+    "receiving_first_downs": 0,
+    "receiving_epa": null,
+    "receiving_2pt_conversions": 0,
+    "receiving_10": 0,
+    "receiving_16": 0,
+    "receiving_20": 0,
+    "receiving_40": 0,
+    "racr": null,
+    "target_share": 0.0,
+    "air_yards_share": 0.0,
+    "wopr": 0.0,
+    "special_teams_tds": 0,
+    "def_tackles_solo": 1,
+    "def_tackles_with_assist": 0,
+    "def_tackle_assists": 0,
+    "def_tackles_for_loss": 0,
+    "def_tackles_for_loss_yards": 0,
+    "def_fumbles_forced": 0,
+    "def_sacks": 0.0,
+    "def_sack_yards": 0.0,
+    "def_qb_hits": 0,
+    "def_interceptions": 0,
+    "def_interception_yards": 0,
+    "def_pass_defended": 0,
+    "def_tds": 0,
+    "def_fumbles": 0,
+    "def_safeties": 0,
+    "def_punt_blocks": 0,
+    "def_pat_blocks": 0,
+    "def_fg_blocks": 0,
+    "def_2pt_atts": 0,
+    "def_2pt_made": 0,
+    "misc_yards": 0,
+    "fumble_recovery_own": 2,
+    "fumble_recovery_yards_own": -6,
+    "fumble_recovery_opp": 0,
+    "fumble_recovery_yards_opp": 0,
+    "fumble_recovery_tds": 0,
+    "penalties": 0,
+    "penalty_yards": 0,
+    "fumbles_forced_by_opp": 2,
+    "fumbles_not_forced": 1,
+    "fumbles_out_of_bounds": 0,
+    "fumbles_total": 3,
+    "fumbles_lost_total": 1,
+    "punt_returns": 0,
+    "punt_return_yards": 0,
+    "kickoff_returns": 0,
+    "kickoff_return_yards": 0,
+    "fg_made": 0,
+    "fg_att": 0,
+    "fg_missed": 0,
+    "fg_blocked": 0,
+    "fg_long": null,
+    "fg_pct": null,
+    "fg_made_0_19": 0,
+    "fg_made_20_29": 0,
+    "fg_made_30_39": 0,
+    "fg_made_40_49": 0,
+    "fg_made_50_59": 0,
+    "fg_made_60_": 0,
+    "fg_missed_0_19": 0,
+    "fg_missed_20_29": 0,
+    "fg_missed_30_39": 0,
+    "fg_missed_40_49": 0,
+    "fg_missed_50_59": 0,
+    "fg_missed_60_": 0,
+    "fg_made_list": null,
+    "fg_missed_list": null,
+    "fg_blocked_list": null,
+    "fg_made_distance": 0,
+    "fg_missed_distance": 0,
+    "fg_blocked_distance": 0,
+    "pat_made": 0,
+    "pat_att": 0,
+    "pat_missed": 0,
+    "pat_blocked": 0,
+    "pat_pct": null,
+    "gwfg_made": 0,
+    "gwfg_att": 0,
+    "gwfg_missed": 0,
+    "gwfg_blocked": 0,
+    "gwfg_distance_list": null,
+    "pt_att": 0,
+    "pt_blocked": 0,
+    "pt_long": null,
+    "pt_yards": 0,
+    "pt_inside_20": 0,
+    "pt_out_of_bounds": 0,
+    "pt_downed": 0,
+    "pt_touchback": 0,
+    "pt_fair_caught": 0,
+    "pt_returned": 0,
+    "pt_return_yards": 0,
+    "pt_return_tds": 0,
+    "pt_net_yards": 0,
+    "fantasy_points": 148.73999999999998,
+    "fantasy_points_ppr": 148.73999999999998
+   },
+   "nflverse_metadata": "{'nflverse_nflfastR_version': '7.0.0.9003', 'nflverse_timestamp': '2026-12-31 05"
+  },
+  "snap_counts": {
+   "n_rows": 22413,
+   "n_columns": 16,
+   "columns": [
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "pfr_game_id",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "game_type",
+     "String"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "player",
+     "String"
+    ],
+    [
+     "pfr_player_id",
+     "String"
+    ],
+    [
+     "position",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "opponent",
+     "String"
+    ],
+    [
+     "offense_snaps",
+     "Float64"
+    ],
+    [
+     "offense_pct",
+     "Float64"
+    ],
+    [
+     "defense_snaps",
+     "Float64"
+    ],
+    [
+     "defense_pct",
+     "Float64"
+    ],
+    [
+     "st_snaps",
+     "Float64"
+    ],
+    [
+     "st_pct",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "game_id": "2026_01_ARI_LAC",
+    "pfr_game_id": "202609130sdg",
+    "season": 2026,
+    "game_type": "REG",
+    "week": 1,
+    "player": "Cole Strange",
+    "pfr_player_id": "StraCo01",
+    "position": "G",
+    "team": "LAC",
+    "opponent": "ARI",
+    "offense_snaps": 55.0,
+    "offense_pct": 1.0,
+    "defense_snaps": 0.0,
+    "defense_pct": 0.0,
+    "st_snaps": 2.0,
+    "st_pct": 0.08
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-29 07:01:12 EST', 'nflverse_type': 'snap counts'"
+  },
+  "injuries": {
+   "n_rows": 5538,
+   "n_columns": 16,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "game_type",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "gsis_id",
+     "String"
+    ],
+    [
+     "position",
+     "String"
+    ],
+    [
+     "full_name",
+     "String"
+    ],
+    [
+     "first_name",
+     "String"
+    ],
+    [
+     "last_name",
+     "String"
+    ],
+    [
+     "report_primary_injury",
+     "String"
+    ],
+    [
+     "report_secondary_injury",
+     "String"
+    ],
+    [
+     "report_status",
+     "String"
+    ],
+    [
+     "practice_primary_injury",
+     "String"
+    ],
+    [
+     "practice_secondary_injury",
+     "String"
+    ],
+    [
+     "practice_status",
+     "String"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "season_type": "REG",
+    "game_type": "REG",
+    "team": "ARI",
+    "week": 1,
+    "gsis_id": "00-0034381",
+    "position": "LB",
+    "full_name": "Josh Sweat",
+    "first_name": "Josh",
+    "last_name": "Sweat",
+    "report_primary_injury": null,
+    "report_secondary_injury": null,
+    "report_status": null,
+    "practice_primary_injury": "Not injury related - resting player",
+    "practice_secondary_injury": "Knee",
+    "practice_status": "Full Participation in Practice"
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 12:01:05 EST', 'nflverse_type': 'injury & pra"
+  },
+  "depth_charts": {
+   "n_rows": 987197,
+   "n_columns": 12,
+   "columns": [
+    [
+     "dt",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "player_name",
+     "String"
+    ],
+    [
+     "espn_id",
+     "String"
+    ],
+    [
+     "gsis_id",
+     "String"
+    ],
+    [
+     "pos_grp_id",
+     "String"
+    ],
+    [
+     "pos_grp",
+     "String"
+    ],
+    [
+     "pos_id",
+     "String"
+    ],
+    [
+     "pos_name",
+     "String"
+    ],
+    [
+     "pos_abb",
+     "String"
+    ],
+    [
+     "pos_slot",
+     "Int32"
+    ],
+    [
+     "pos_rank",
+     "Int32"
+    ]
+   ],
+   "sample": {
+    "dt": "2026-12-31T17:01:04Z",
+    "team": "ARI",
+    "player_name": "Josh Sweat",
+    "espn_id": "3693166",
+    "gsis_id": "00-0034381",
+    "pos_grp_id": "16",
+    "pos_grp": "Base 4-3 D",
+    "pos_id": "11",
+    "pos_name": "Left Defensive End",
+    "pos_abb": "LDE",
+    "pos_slot": 1,
+    "pos_rank": 1
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 12:01:06 EST', 'nflverse_type': 'depth charts"
+  },
+  "draft_picks": {
+   "n_rows": 257,
+   "n_columns": 36,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "round",
+     "Int32"
+    ],
+    [
+     "pick",
+     "Int32"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "gsis_id",
+     "String"
+    ],
+    [
+     "pfr_player_id",
+     "String"
+    ],
+    [
+     "cfb_player_id",
+     "String"
+    ],
+    [
+     "pfr_player_name",
+     "String"
+    ],
+    [
+     "hof",
+     "Boolean"
+    ],
+    [
+     "position",
+     "String"
+    ],
+    [
+     "category",
+     "String"
+    ],
+    [
+     "side",
+     "String"
+    ],
+    [
+     "college",
+     "String"
+    ],
+    [
+     "age",
+     "Int32"
+    ],
+    [
+     "to",
+     "Int32"
+    ],
+    [
+     "allpro",
+     "Int32"
+    ],
+    [
+     "probowls",
+     "Int32"
+    ],
+    [
+     "seasons_started",
+     "Int32"
+    ],
+    [
+     "w_av",
+     "Int32"
+    ],
+    [
+     "car_av",
+     "Boolean"
+    ],
+    [
+     "dr_av",
+     "Int32"
+    ],
+    [
+     "games",
+     "Int32"
+    ],
+    [
+     "pass_completions",
+     "Int32"
+    ],
+    [
+     "pass_attempts",
+     "Int32"
+    ],
+    [
+     "pass_yards",
+     "Int32"
+    ],
+    [
+     "pass_tds",
+     "Int32"
+    ],
+    [
+     "pass_ints",
+     "Int32"
+    ],
+    [
+     "rush_atts",
+     "Int32"
+    ],
+    [
+     "rush_yards",
+     "Int32"
+    ],
+    [
+     "rush_tds",
+     "Int32"
+    ],
+    [
+     "receptions",
+     "Int32"
+    ],
+    [
+     "rec_yards",
+     "Int32"
+    ],
+    [
+     "rec_tds",
+     "Int32"
+    ],
+    [
+     "def_solo_tackles",
+     "Int32"
+    ],
+    [
+     "def_ints",
+     "Int32"
+    ],
+    [
+     "def_sacks",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "round": 1,
+    "pick": 1,
+    "team": "LVR",
+    "gsis_id": "00-0041562",
+    "pfr_player_id": "MendFe00",
+    "cfb_player_id": "fernando-mendoza-1",
+    "pfr_player_name": "Fernando Mendoza",
+    "hof": false,
+    "position": "QB",
+    "category": "QB",
+    "side": "O",
+    "college": "Indiana",
+    "age": 22,
+    "to": 2026,
+    "allpro": 0,
+    "probowls": 0,
+    "seasons_started": 0,
+    "w_av": 0,
+    "car_av": null,
+    "dr_av": 0,
+    "games": 7,
+    "pass_completions": 115,
+    "pass_attempts": 181,
+    "pass_yards": 1308,
+    "pass_tds": 6,
+    "pass_ints": 2,
+    "rush_atts": 31,
+    "rush_yards": 162,
+    "rush_tds": 2,
+    "receptions": 0,
+    "rec_yards": 0,
+    "rec_tds": 0,
+    "def_solo_tackles": null,
+    "def_ints": null,
+    "def_sacks": null
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-30 00:03:12 EST', 'nflverse_type': 'Draft Picks,"
+  },
+  "transactions": {
+   "n_rows": 6655,
+   "n_columns": 12,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "date",
+     "Date"
+    ],
+    [
+     "transaction_type",
+     "String"
+    ],
+    [
+     "transaction_code",
+     "String"
+    ],
+    [
+     "description",
+     "String"
+    ],
+    [
+     "gsis_id",
+     "String"
+    ],
+    [
+     "esb_id",
+     "String"
+    ],
+    [
+     "full_name",
+     "String"
+    ],
+    [
+     "first_name",
+     "String"
+    ],
+    [
+     "last_name",
+     "String"
+    ],
+    [
+     "from_team",
+     "String"
+    ],
+    [
+     "to_team",
+     "String"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "date": "2026-03-11",
+    "transaction_type": "waivers",
+    "transaction_code": "RL01",
+    "description": "Terminated Via Waivers, all contracts",
+    "gsis_id": "00-0038096",
+    "esb_id": "PAS068486",
+    "full_name": "Joshua Paschal",
+    "first_name": "Joshua",
+    "last_name": "Paschal",
+    "from_team": "DET",
+    "to_team": null
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 12:01:14 EST', 'nflverse_type': 'transactions"
+  },
+  "trades": {
+   "n_rows": 63,
+   "n_columns": 11,
+   "columns": [
+    [
+     "trade_id",
+     "Int32"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "trade_date",
+     "Date"
+    ],
+    [
+     "gave",
+     "String"
+    ],
+    [
+     "received",
+     "String"
+    ],
+    [
+     "pick_season",
+     "Int32"
+    ],
+    [
+     "pick_round",
+     "Int32"
+    ],
+    [
+     "pick_number",
+     "Int32"
+    ],
+    [
+     "conditional",
+     "Int32"
+    ],
+    [
+     "pfr_id",
+     "String"
+    ],
+    [
+     "pfr_name",
+     "String"
+    ]
+   ],
+   "sample": {
+    "trade_id": 2040,
+    "season": 2026,
+    "trade_date": "2026-02-26",
+    "gave": "TEN",
+    "received": "NYJ",
+    "pick_season": null,
+    "pick_round": null,
+    "pick_number": null,
+    "conditional": null,
+    "pfr_id": "SweaTV01",
+    "pfr_name": "T'Vondre Sweat"
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-05-19 11:28:21 EDT', 'nflverse_type': 'trades, via "
+  },
+  "nextgen_stats_passing": {
+   "n_rows": 520,
+   "n_columns": 29,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "player_display_name",
+     "String"
+    ],
+    [
+     "player_position",
+     "String"
+    ],
+    [
+     "team_abbr",
+     "String"
+    ],
+    [
+     "avg_time_to_throw",
+     "Float64"
+    ],
+    [
+     "avg_completed_air_yards",
+     "Float64"
+    ],
+    [
+     "avg_intended_air_yards",
+     "Float64"
+    ],
+    [
+     "avg_air_yards_differential",
+     "Float64"
+    ],
+    [
+     "aggressiveness",
+     "Float64"
+    ],
+    [
+     "max_completed_air_distance",
+     "Float64"
+    ],
+    [
+     "avg_air_yards_to_sticks",
+     "Float64"
+    ],
+    [
+     "attempts",
+     "Int32"
+    ],
+    [
+     "pass_yards",
+     "Int32"
+    ],
+    [
+     "pass_touchdowns",
+     "Int32"
+    ],
+    [
+     "interceptions",
+     "Int32"
+    ],
+    [
+     "passer_rating",
+     "Float64"
+    ],
+    [
+     "completions",
+     "Int32"
+    ],
+    [
+     "completion_percentage",
+     "Float64"
+    ],
+    [
+     "expected_completion_percentage",
+     "Float64"
+    ],
+    [
+     "completion_percentage_above_expectation",
+     "Float64"
+    ],
+    [
+     "avg_air_distance",
+     "Float64"
+    ],
+    [
+     "max_air_distance",
+     "Float64"
+    ],
+    [
+     "player_gsis_id",
+     "String"
+    ],
+    [
+     "player_first_name",
+     "String"
+    ],
+    [
+     "player_last_name",
+     "String"
+    ],
+    [
+     "player_jersey_number",
+     "Int32"
+    ],
+    [
+     "player_short_name",
+     "String"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "season_type": "REG",
+    "week": 0,
+    "player_display_name": "Shedeur Sanders",
+    "player_position": "QB",
+    "team_abbr": "CLE",
+    "avg_time_to_throw": 3.1729066666666665,
+    "avg_completed_air_yards": 5.003461538461537,
+    "avg_intended_air_yards": 6.097234042553191,
+    "avg_air_yards_differential": -1.0937725040916533,
+    "aggressiveness": 7.9470198675496695,
+    "max_completed_air_distance": 48.60071810169064,
+    "avg_air_yards_to_sticks": -3.0091489361702135,
+    "attempts": 151,
+    "pass_yards": 1183,
+    "pass_touchdowns": 6,
+    "interceptions": 2,
+    "passer_rating": 99.84823399558499,
+    "completions": 104,
+    "completion_percentage": 68.87417218543047,
+    "expected_completion_percentage": 64.60019867549669,
+    "completion_percentage_above_expectation": 4.273973509933771,
+    "avg_air_distance": 19.63973746471189,
+    "max_air_distance": 51.15098532775298,
+    "player_gsis_id": "00-0040668",
+    "player_first_name": "Shedeur",
+    "player_last_name": "Sanders",
+    "player_jersey_number": 2,
+    "player_short_name": "S.Sanders"
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 02:01:06 EST', 'nflverse_type': 'Next Gen Sta"
+  },
+  "nextgen_stats_receiving": {
+   "n_rows": 1223,
+   "n_columns": 23,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "player_display_name",
+     "String"
+    ],
+    [
+     "player_position",
+     "String"
+    ],
+    [
+     "team_abbr",
+     "String"
+    ],
+    [
+     "avg_cushion",
+     "Float64"
+    ],
+    [
+     "avg_separation",
+     "Float64"
+    ],
+    [
+     "avg_intended_air_yards",
+     "Float64"
+    ],
+    [
+     "percent_share_of_intended_air_yards",
+     "Float64"
+    ],
+    [
+     "receptions",
+     "Int32"
+    ],
+    [
+     "targets",
+     "Int32"
+    ],
+    [
+     "catch_percentage",
+     "Float64"
+    ],
+    [
+     "yards",
+     "Int32"
+    ],
+    [
+     "rec_touchdowns",
+     "Int32"
+    ],
+    [
+     "avg_yac",
+     "Float64"
+    ],
+    [
+     "avg_expected_yac",
+     "Float64"
+    ],
+    [
+     "avg_yac_above_expectation",
+     "Float64"
+    ],
+    [
+     "player_gsis_id",
+     "String"
+    ],
+    [
+     "player_first_name",
+     "String"
+    ],
+    [
+     "player_last_name",
+     "String"
+    ],
+    [
+     "player_jersey_number",
+     "Int32"
+    ],
+    [
+     "player_short_name",
+     "String"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "season_type": "REG",
+    "week": 0,
+    "player_display_name": "Jakobi Meyers",
+    "player_position": "WR",
+    "team_abbr": "JAX",
+    "avg_cushion": 7.99752688172043,
+    "avg_separation": 2.932041918255707,
+    "avg_intended_air_yards": 10.971958762886597,
+    "percent_share_of_intended_air_yards": 25.983144695852577,
+    "receptions": 61,
+    "targets": 97,
+    "catch_percentage": 62.88659793814433,
+    "yards": 765,
+    "rec_touchdowns": 4,
+    "avg_yac": 2.42672131147541,
+    "avg_expected_yac": 2.4561422893121336,
+    "avg_yac_above_expectation": -0.029420977836723594,
+    "player_gsis_id": "00-0034960",
+    "player_first_name": "Jakobi",
+    "player_last_name": "Meyers",
+    "player_jersey_number": 3,
+    "player_short_name": "J.Meyers"
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 02:01:13 EST', 'nflverse_type': 'Next Gen Sta"
+  },
+  "nextgen_stats_rushing": {
+   "n_rows": 541,
+   "n_columns": 22,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "player_display_name",
+     "String"
+    ],
+    [
+     "player_position",
+     "String"
+    ],
+    [
+     "team_abbr",
+     "String"
+    ],
+    [
+     "efficiency",
+     "Float64"
+    ],
+    [
+     "percent_attempts_gte_eight_defenders",
+     "Float64"
+    ],
+    [
+     "avg_time_to_los",
+     "Float64"
+    ],
+    [
+     "rush_attempts",
+     "Int32"
+    ],
+    [
+     "rush_yards",
+     "Int32"
+    ],
+    [
+     "avg_rush_yards",
+     "Float64"
+    ],
+    [
+     "rush_touchdowns",
+     "Int32"
+    ],
+    [
+     "player_gsis_id",
+     "String"
+    ],
+    [
+     "player_first_name",
+     "String"
+    ],
+    [
+     "player_last_name",
+     "String"
+    ],
+    [
+     "player_jersey_number",
+     "Int32"
+    ],
+    [
+     "player_short_name",
+     "String"
+    ],
+    [
+     "expected_rush_yards",
+     "Float64"
+    ],
+    [
+     "rush_yards_over_expected",
+     "Float64"
+    ],
+    [
+     "rush_yards_over_expected_per_att",
+     "Float64"
+    ],
+    [
+     "rush_pct_over_expected",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "season_type": "REG",
+    "week": 0,
+    "player_display_name": "Kyle Monangai",
+    "player_position": "RB",
+    "team_abbr": "CHI",
+    "efficiency": 3.442779661016949,
+    "percent_attempts_gte_eight_defenders": 29.00763358778626,
+    "avg_time_to_los": 2.5429749999999998,
+    "rush_attempts": 131,
+    "rush_yards": 590,
+    "avg_rush_yards": 4.5038167938931295,
+    "rush_touchdowns": 7,
+    "player_gsis_id": "00-0040236",
+    "player_first_name": "Kyle",
+    "player_last_name": "Monangai",
+    "player_jersey_number": 25,
+    "player_short_name": "K.Monangai",
+    "expected_rush_yards": 559.7680965926036,
+    "rush_yards_over_expected": 22.23190340739643,
+    "rush_yards_over_expected_per_att": 0.1736867453702846,
+    "rush_pct_over_expected": 0.3515625
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 02:01:10 EST', 'nflverse_type': 'Next Gen Sta"
+  },
+  "espn_qbr_season": {
+   "n_rows": 135,
+   "n_columns": 24,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "game_week",
+     "String"
+    ],
+    [
+     "team_abb",
+     "String"
+    ],
+    [
+     "player_id",
+     "String"
+    ],
+    [
+     "gsis_id",
+     "String"
+    ],
+    [
+     "name_short",
+     "String"
+    ],
+    [
+     "rank",
+     "Float64"
+    ],
+    [
+     "qbr_total",
+     "Float64"
+    ],
+    [
+     "pts_added",
+     "Float64"
+    ],
+    [
+     "qb_plays",
+     "Float64"
+    ],
+    [
+     "epa_total",
+     "Float64"
+    ],
+    [
+     "pass",
+     "Float64"
+    ],
+    [
+     "run",
+     "Float64"
+    ],
+    [
+     "exp_sack",
+     "Float64"
+    ],
+    [
+     "penalty",
+     "Float64"
+    ],
+    [
+     "qbr_raw",
+     "Float64"
+    ],
+    [
+     "sack",
+     "Float64"
+    ],
+    [
+     "name_first",
+     "String"
+    ],
+    [
+     "name_last",
+     "String"
+    ],
+    [
+     "name_display",
+     "String"
+    ],
+    [
+     "headshot_href",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "qualified",
+     "Boolean"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "season_type": "Regular",
+    "game_week": "Season Total",
+    "team_abb": "SF",
+    "player_id": "4361741",
+    "gsis_id": "00-0037834",
+    "name_short": "B. Purdy",
+    "rank": 1.0,
+    "qbr_total": 80.6,
+    "pts_added": 54.5,
+    "qb_plays": 516.0,
+    "epa_total": 98.5,
+    "pass": 81.5,
+    "run": 15.2,
+    "exp_sack": 0.0,
+    "penalty": 1.9,
+    "qbr_raw": 81.7,
+    "sack": -9.3,
+    "name_first": "Brock",
+    "name_last": "Purdy",
+    "name_display": "Brock Purdy",
+    "headshot_href": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+    "team": "49ers",
+    "qualified": true
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-29 07:01:09 EST', 'nflverse_type': 'ESPN QBR'}"
+  },
+  "espn_qbr_week": {
+   "n_rows": 648,
+   "n_columns": 32,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "nflverse_game_id",
+     "String"
+    ],
+    [
+     "game_week",
+     "Int32"
+    ],
+    [
+     "week_text",
+     "String"
+    ],
+    [
+     "team_abb",
+     "String"
+    ],
+    [
+     "player_id",
+     "String"
+    ],
+    [
+     "gsis_id",
+     "String"
+    ],
+    [
+     "name_short",
+     "String"
+    ],
+    [
+     "rank",
+     "Float64"
+    ],
+    [
+     "qbr_total",
+     "Float64"
+    ],
+    [
+     "pts_added",
+     "Float64"
+    ],
+    [
+     "qb_plays",
+     "Float64"
+    ],
+    [
+     "epa_total",
+     "Float64"
+    ],
+    [
+     "pass",
+     "Float64"
+    ],
+    [
+     "run",
+     "Float64"
+    ],
+    [
+     "exp_sack",
+     "Float64"
+    ],
+    [
+     "penalty",
+     "Float64"
+    ],
+    [
+     "qbr_raw",
+     "Float64"
+    ],
+    [
+     "sack",
+     "Float64"
+    ],
+    [
+     "name_first",
+     "String"
+    ],
+    [
+     "name_last",
+     "String"
+    ],
+    [
+     "name_display",
+     "String"
+    ],
+    [
+     "headshot_href",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "opp_id",
+     "String"
+    ],
+    [
+     "opp_abb",
+     "String"
+    ],
+    [
+     "opp_team",
+     "String"
+    ],
+    [
+     "opp_name",
+     "String"
+    ],
+    [
+     "week_num",
+     "Int32"
+    ],
+    [
+     "qualified",
+     "Boolean"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "season_type": "Regular",
+    "game_id": "401872656",
+    "nflverse_game_id": "2026_01_NE_SEA",
+    "game_week": 1,
+    "week_text": "Week 1",
+    "team_abb": "SEA",
+    "player_id": "3924327",
+    "gsis_id": "00-0035704",
+    "name_short": "D. Lock",
+    "rank": 8.0,
+    "qbr_total": 80.4,
+    "pts_added": 2.9,
+    "qb_plays": 30.0,
+    "epa_total": 5.7,
+    "pass": 5.2,
+    "run": 1.2,
+    "exp_sack": 0.0,
+    "penalty": -0.6,
+    "qbr_raw": 79.3,
+    "sack": -0.4,
+    "name_first": "Drew",
+    "name_last": "Lock",
+    "name_display": "Drew Lock",
+    "headshot_href": "https://a.espncdn.com/i/headshots/nfl/players/full/3924327.png",
+    "team": "Seahawks",
+    "opp_id": "17",
+    "opp_abb": "NE",
+    "opp_team": "New England Patriots",
+    "opp_name": "Patriots",
+    "week_num": 1,
+    "qualified": true
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-29 07:01:13 EST', 'nflverse_type': 'ESPN QBR'}"
+  },
+  "pfr_advstats_pass": {
+   "n_rows": 570,
+   "n_columns": 24,
+   "columns": [
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "pfr_game_id",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "game_type",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "opponent",
+     "String"
+    ],
+    [
+     "pfr_player_name",
+     "String"
+    ],
+    [
+     "pfr_player_id",
+     "String"
+    ],
+    [
+     "passing_drops",
+     "Float64"
+    ],
+    [
+     "passing_drop_pct",
+     "Float64"
+    ],
+    [
+     "receiving_drop",
+     "Float64"
+    ],
+    [
+     "receiving_drop_pct",
+     "Float64"
+    ],
+    [
+     "passing_bad_throws",
+     "Float64"
+    ],
+    [
+     "passing_bad_throw_pct",
+     "Float64"
+    ],
+    [
+     "times_sacked",
+     "Float64"
+    ],
+    [
+     "times_blitzed",
+     "Float64"
+    ],
+    [
+     "times_hurried",
+     "Float64"
+    ],
+    [
+     "times_hit",
+     "Float64"
+    ],
+    [
+     "times_pressured",
+     "Float64"
+    ],
+    [
+     "times_pressured_pct",
+     "Float64"
+    ],
+    [
+     "def_times_blitzed",
+     "Float64"
+    ],
+    [
+     "def_times_hurried",
+     "Float64"
+    ],
+    [
+     "def_times_hitqb",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "game_id": "2026_01_NE_SEA",
+    "pfr_game_id": "202609090sea",
+    "season": 2026,
+    "week": 1,
+    "game_type": "REG",
+    "team": "SEA",
+    "opponent": "NE",
+    "pfr_player_name": "Drew Lock",
+    "pfr_player_id": "LockDr00",
+    "passing_drops": 0.0,
+    "passing_drop_pct": 0.0,
+    "receiving_drop": null,
+    "receiving_drop_pct": null,
+    "passing_bad_throws": 4.0,
+    "passing_bad_throw_pct": 0.182,
+    "times_sacked": 1.0,
+    "times_blitzed": 8.0,
+    "times_hurried": 0.0,
+    "times_hit": 4.0,
+    "times_pressured": 5.0,
+    "times_pressured_pct": 0.208,
+    "def_times_blitzed": null,
+    "def_times_hurried": null,
+    "def_times_hitqb": null
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 07:02:50 EST', 'nflverse_type': 'advanced pas"
+  },
+  "pfr_advstats_rush": {
+   "n_rows": 1924,
+   "n_columns": 16,
+   "columns": [
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "pfr_game_id",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "game_type",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "opponent",
+     "String"
+    ],
+    [
+     "pfr_player_name",
+     "String"
+    ],
+    [
+     "pfr_player_id",
+     "String"
+    ],
+    [
+     "carries",
+     "Float64"
+    ],
+    [
+     "rushing_yards_before_contact",
+     "Float64"
+    ],
+    [
+     "rushing_yards_before_contact_avg",
+     "Float64"
+    ],
+    [
+     "rushing_yards_after_contact",
+     "Float64"
+    ],
+    [
+     "rushing_yards_after_contact_avg",
+     "Float64"
+    ],
+    [
+     "rushing_broken_tackles",
+     "Float64"
+    ],
+    [
+     "receiving_broken_tackles",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "game_id": "2026_01_NE_SEA",
+    "pfr_game_id": "202609090sea",
+    "season": 2026,
+    "week": 1,
+    "game_type": "REG",
+    "team": "SEA",
+    "opponent": "NE",
+    "pfr_player_name": "Jadarian Price",
+    "pfr_player_id": "PricJa02",
+    "carries": 10.0,
+    "rushing_yards_before_contact": 35.0,
+    "rushing_yards_before_contact_avg": 3.5,
+    "rushing_yards_after_contact": 17.0,
+    "rushing_yards_after_contact_avg": 1.7,
+    "rushing_broken_tackles": 0.0,
+    "receiving_broken_tackles": null
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 07:02:53 EST', 'nflverse_type': 'advanced rus"
+  },
+  "pfr_advstats_rec": {
+   "n_rows": 3829,
+   "n_columns": 17,
+   "columns": [
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "pfr_game_id",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "game_type",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "opponent",
+     "String"
+    ],
+    [
+     "pfr_player_name",
+     "String"
+    ],
+    [
+     "pfr_player_id",
+     "String"
+    ],
+    [
+     "rushing_broken_tackles",
+     "Float64"
+    ],
+    [
+     "receiving_broken_tackles",
+     "Float64"
+    ],
+    [
+     "passing_drops",
+     "Float64"
+    ],
+    [
+     "passing_drop_pct",
+     "Float64"
+    ],
+    [
+     "receiving_drop",
+     "Float64"
+    ],
+    [
+     "receiving_drop_pct",
+     "Float64"
+    ],
+    [
+     "receiving_int",
+     "Float64"
+    ],
+    [
+     "receiving_rat",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "game_id": "2026_01_NE_SEA",
+    "pfr_game_id": "202609090sea",
+    "season": 2026,
+    "week": 1,
+    "game_type": "REG",
+    "team": "SEA",
+    "opponent": "NE",
+    "pfr_player_name": "Jaxon Smith-Njigba",
+    "pfr_player_id": "SmitJa06",
+    "rushing_broken_tackles": null,
+    "receiving_broken_tackles": 0.0,
+    "passing_drops": null,
+    "passing_drop_pct": null,
+    "receiving_drop": 0.0,
+    "receiving_drop_pct": 0.0,
+    "receiving_int": 0.0,
+    "receiving_rat": 139.2
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 07:02:56 EST', 'nflverse_type': 'advanced rec"
+  },
+  "pfr_advstats_def": {
+   "n_rows": 6803,
+   "n_columns": 29,
+   "columns": [
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "pfr_game_id",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "game_type",
+     "String"
+    ],
+    [
+     "team",
+     "String"
+    ],
+    [
+     "opponent",
+     "String"
+    ],
+    [
+     "pfr_player_name",
+     "String"
+    ],
+    [
+     "pfr_player_id",
+     "String"
+    ],
+    [
+     "def_ints",
+     "Float64"
+    ],
+    [
+     "def_targets",
+     "Float64"
+    ],
+    [
+     "def_completions_allowed",
+     "Float64"
+    ],
+    [
+     "def_completion_pct",
+     "Float64"
+    ],
+    [
+     "def_yards_allowed",
+     "Float64"
+    ],
+    [
+     "def_yards_allowed_per_cmp",
+     "Float64"
+    ],
+    [
+     "def_yards_allowed_per_tgt",
+     "Float64"
+    ],
+    [
+     "def_receiving_td_allowed",
+     "Float64"
+    ],
+    [
+     "def_passer_rating_allowed",
+     "Float64"
+    ],
+    [
+     "def_adot",
+     "Float64"
+    ],
+    [
+     "def_air_yards_completed",
+     "Float64"
+    ],
+    [
+     "def_yards_after_catch",
+     "Float64"
+    ],
+    [
+     "def_times_blitzed",
+     "Float64"
+    ],
+    [
+     "def_times_hurried",
+     "Float64"
+    ],
+    [
+     "def_times_hitqb",
+     "Float64"
+    ],
+    [
+     "def_sacks",
+     "Float64"
+    ],
+    [
+     "def_pressures",
+     "Float64"
+    ],
+    [
+     "def_tackles_combined",
+     "Float64"
+    ],
+    [
+     "def_missed_tackles",
+     "Float64"
+    ],
+    [
+     "def_missed_tackle_pct",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "game_id": "2026_01_NE_SEA",
+    "pfr_game_id": "202609090sea",
+    "season": 2026,
+    "week": 1,
+    "game_type": "REG",
+    "team": "SEA",
+    "opponent": "NE",
+    "pfr_player_name": "Ernest Jones",
+    "pfr_player_id": "JoneEr01",
+    "def_ints": 0.0,
+    "def_targets": 7.0,
+    "def_completions_allowed": 6.0,
+    "def_completion_pct": 0.857,
+    "def_yards_allowed": 69.0,
+    "def_yards_allowed_per_cmp": 11.5,
+    "def_yards_allowed_per_tgt": 9.9,
+    "def_receiving_td_allowed": 0.0,
+    "def_passer_rating_allowed": 107.7,
+    "def_adot": 3.9,
+    "def_air_yards_completed": 27.0,
+    "def_yards_after_catch": 42.0,
+    "def_times_blitzed": 2.0,
+    "def_times_hurried": 0.0,
+    "def_times_hitqb": 0.0,
+    "def_sacks": 0.0,
+    "def_pressures": 0.0,
+    "def_tackles_combined": 13.0,
+    "def_missed_tackles": 0.0,
+    "def_missed_tackle_pct": 0.0
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 07:03:00 EST', 'nflverse_type': 'advanced def"
+  },
+  "combine": {
+   "n_rows": 319,
+   "n_columns": 18,
+   "columns": [
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "draft_year",
+     "Float64"
+    ],
+    [
+     "draft_team",
+     "String"
+    ],
+    [
+     "draft_round",
+     "Float64"
+    ],
+    [
+     "draft_ovr",
+     "Float64"
+    ],
+    [
+     "pfr_id",
+     "String"
+    ],
+    [
+     "cfb_id",
+     "String"
+    ],
+    [
+     "player_name",
+     "String"
+    ],
+    [
+     "pos",
+     "String"
+    ],
+    [
+     "school",
+     "String"
+    ],
+    [
+     "ht",
+     "String"
+    ],
+    [
+     "wt",
+     "Float64"
+    ],
+    [
+     "forty",
+     "Float64"
+    ],
+    [
+     "bench",
+     "Float64"
+    ],
+    [
+     "vertical",
+     "Float64"
+    ],
+    [
+     "broad_jump",
+     "Float64"
+    ],
+    [
+     "cone",
+     "Float64"
+    ],
+    [
+     "shuttle",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "season": 2026,
+    "draft_year": null,
+    "draft_team": null,
+    "draft_round": null,
+    "draft_ovr": null,
+    "pfr_id": "AdamCh01",
+    "cfb_id": "chris-adams-2",
+    "player_name": "Chris Adams",
+    "pos": "OT",
+    "school": "Memphis",
+    "ht": "6-5",
+    "wt": 311.0,
+    "forty": null,
+    "bench": null,
+    "vertical": null,
+    "broad_jump": null,
+    "cone": null,
+    "shuttle": null
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-03-12 13:51:54 EDT', 'nflverse_type': 'combine meas"
+  },
+  "officials": {
+   "n_rows": 1920,
+   "n_columns": 8,
+   "columns": [
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "official_name",
+     "String"
+    ],
+    [
+     "position",
+     "String"
+    ],
+    [
+     "jersey_number",
+     "Int32"
+    ],
+    [
+     "official_id",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "week",
+     "Int32"
+    ]
+   ],
+   "sample": {
+    "game_id": "2026_01_NE_SEA",
+    "official_name": "Adrian Hill",
+    "position": "Referee",
+    "jersey_number": 29,
+    "official_id": "OFF0439",
+    "season": 2026,
+    "season_type": "REG",
+    "week": 1
+   },
+   "nflverse_metadata": "{'nflverse_timestamp': '2026-12-31 12:01:38 EST', 'nflverse_type': 'officials'}"
+  },
+  "pbp": {
+   "n_rows": 41761,
+   "n_columns": 372,
+   "columns": [
+    [
+     "play_id",
+     "Float64"
+    ],
+    [
+     "game_id",
+     "String"
+    ],
+    [
+     "old_game_id",
+     "String"
+    ],
+    [
+     "home_team",
+     "String"
+    ],
+    [
+     "away_team",
+     "String"
+    ],
+    [
+     "season_type",
+     "String"
+    ],
+    [
+     "week",
+     "Int32"
+    ],
+    [
+     "posteam",
+     "String"
+    ],
+    [
+     "posteam_type",
+     "String"
+    ],
+    [
+     "defteam",
+     "String"
+    ],
+    [
+     "side_of_field",
+     "String"
+    ],
+    [
+     "yardline_100",
+     "Float64"
+    ],
+    [
+     "game_date",
+     "String"
+    ],
+    [
+     "quarter_seconds_remaining",
+     "Float64"
+    ],
+    [
+     "half_seconds_remaining",
+     "Float64"
+    ],
+    [
+     "game_seconds_remaining",
+     "Float64"
+    ],
+    [
+     "game_half",
+     "String"
+    ],
+    [
+     "quarter_end",
+     "Float64"
+    ],
+    [
+     "drive",
+     "Float64"
+    ],
+    [
+     "sp",
+     "Float64"
+    ],
+    [
+     "qtr",
+     "Float64"
+    ],
+    [
+     "down",
+     "Float64"
+    ],
+    [
+     "goal_to_go",
+     "Float64"
+    ],
+    [
+     "time",
+     "String"
+    ],
+    [
+     "yrdln",
+     "String"
+    ],
+    [
+     "ydstogo",
+     "Float64"
+    ],
+    [
+     "ydsnet",
+     "Float64"
+    ],
+    [
+     "desc",
+     "String"
+    ],
+    [
+     "play_type",
+     "String"
+    ],
+    [
+     "yards_gained",
+     "Float64"
+    ],
+    [
+     "shotgun",
+     "Float64"
+    ],
+    [
+     "no_huddle",
+     "Float64"
+    ],
+    [
+     "qb_dropback",
+     "Float64"
+    ],
+    [
+     "qb_kneel",
+     "Float64"
+    ],
+    [
+     "qb_spike",
+     "Float64"
+    ],
+    [
+     "qb_scramble",
+     "Float64"
+    ],
+    [
+     "pass_length",
+     "String"
+    ],
+    [
+     "pass_location",
+     "String"
+    ],
+    [
+     "air_yards",
+     "Float64"
+    ],
+    [
+     "yards_after_catch",
+     "Float64"
+    ],
+    [
+     "run_location",
+     "String"
+    ],
+    [
+     "run_gap",
+     "String"
+    ],
+    [
+     "field_goal_result",
+     "String"
+    ],
+    [
+     "kick_distance",
+     "Float64"
+    ],
+    [
+     "extra_point_result",
+     "String"
+    ],
+    [
+     "two_point_conv_result",
+     "String"
+    ],
+    [
+     "home_timeouts_remaining",
+     "Float64"
+    ],
+    [
+     "away_timeouts_remaining",
+     "Float64"
+    ],
+    [
+     "timeout",
+     "Float64"
+    ],
+    [
+     "timeout_team",
+     "String"
+    ],
+    [
+     "td_team",
+     "String"
+    ],
+    [
+     "td_player_name",
+     "String"
+    ],
+    [
+     "td_player_id",
+     "String"
+    ],
+    [
+     "posteam_timeouts_remaining",
+     "Float64"
+    ],
+    [
+     "defteam_timeouts_remaining",
+     "Float64"
+    ],
+    [
+     "total_home_score",
+     "Float64"
+    ],
+    [
+     "total_away_score",
+     "Float64"
+    ],
+    [
+     "posteam_score",
+     "Float64"
+    ],
+    [
+     "defteam_score",
+     "Float64"
+    ],
+    [
+     "score_differential",
+     "Float64"
+    ],
+    [
+     "posteam_score_post",
+     "Float64"
+    ],
+    [
+     "defteam_score_post",
+     "Float64"
+    ],
+    [
+     "score_differential_post",
+     "Float64"
+    ],
+    [
+     "no_score_prob",
+     "Float64"
+    ],
+    [
+     "opp_fg_prob",
+     "Float64"
+    ],
+    [
+     "opp_safety_prob",
+     "Float64"
+    ],
+    [
+     "opp_td_prob",
+     "Float64"
+    ],
+    [
+     "fg_prob",
+     "Float64"
+    ],
+    [
+     "safety_prob",
+     "Float64"
+    ],
+    [
+     "td_prob",
+     "Float64"
+    ],
+    [
+     "extra_point_prob",
+     "Float64"
+    ],
+    [
+     "two_point_conversion_prob",
+     "Float64"
+    ],
+    [
+     "ep",
+     "Float64"
+    ],
+    [
+     "epa",
+     "Float64"
+    ],
+    [
+     "total_home_epa",
+     "Float64"
+    ],
+    [
+     "total_away_epa",
+     "Float64"
+    ],
+    [
+     "total_home_rush_epa",
+     "Float64"
+    ],
+    [
+     "total_away_rush_epa",
+     "Float64"
+    ],
+    [
+     "total_home_pass_epa",
+     "Float64"
+    ],
+    [
+     "total_away_pass_epa",
+     "Float64"
+    ],
+    [
+     "air_epa",
+     "Float64"
+    ],
+    [
+     "yac_epa",
+     "Float64"
+    ],
+    [
+     "comp_air_epa",
+     "Float64"
+    ],
+    [
+     "comp_yac_epa",
+     "Float64"
+    ],
+    [
+     "total_home_comp_air_epa",
+     "Float64"
+    ],
+    [
+     "total_away_comp_air_epa",
+     "Float64"
+    ],
+    [
+     "total_home_comp_yac_epa",
+     "Float64"
+    ],
+    [
+     "total_away_comp_yac_epa",
+     "Float64"
+    ],
+    [
+     "total_home_raw_air_epa",
+     "Float64"
+    ],
+    [
+     "total_away_raw_air_epa",
+     "Float64"
+    ],
+    [
+     "total_home_raw_yac_epa",
+     "Float64"
+    ],
+    [
+     "total_away_raw_yac_epa",
+     "Float64"
+    ],
+    [
+     "wp",
+     "Float64"
+    ],
+    [
+     "def_wp",
+     "Float64"
+    ],
+    [
+     "home_wp",
+     "Float64"
+    ],
+    [
+     "away_wp",
+     "Float64"
+    ],
+    [
+     "wpa",
+     "Float64"
+    ],
+    [
+     "vegas_wpa",
+     "Float64"
+    ],
+    [
+     "vegas_home_wpa",
+     "Float64"
+    ],
+    [
+     "home_wp_post",
+     "Float64"
+    ],
+    [
+     "away_wp_post",
+     "Float64"
+    ],
+    [
+     "vegas_wp",
+     "Float64"
+    ],
+    [
+     "vegas_home_wp",
+     "Float64"
+    ],
+    [
+     "total_home_rush_wpa",
+     "Float64"
+    ],
+    [
+     "total_away_rush_wpa",
+     "Float64"
+    ],
+    [
+     "total_home_pass_wpa",
+     "Float64"
+    ],
+    [
+     "total_away_pass_wpa",
+     "Float64"
+    ],
+    [
+     "air_wpa",
+     "Float64"
+    ],
+    [
+     "yac_wpa",
+     "Float64"
+    ],
+    [
+     "comp_air_wpa",
+     "Float64"
+    ],
+    [
+     "comp_yac_wpa",
+     "Float64"
+    ],
+    [
+     "total_home_comp_air_wpa",
+     "Float64"
+    ],
+    [
+     "total_away_comp_air_wpa",
+     "Float64"
+    ],
+    [
+     "total_home_comp_yac_wpa",
+     "Float64"
+    ],
+    [
+     "total_away_comp_yac_wpa",
+     "Float64"
+    ],
+    [
+     "total_home_raw_air_wpa",
+     "Float64"
+    ],
+    [
+     "total_away_raw_air_wpa",
+     "Float64"
+    ],
+    [
+     "total_home_raw_yac_wpa",
+     "Float64"
+    ],
+    [
+     "total_away_raw_yac_wpa",
+     "Float64"
+    ],
+    [
+     "punt_blocked",
+     "Float64"
+    ],
+    [
+     "first_down_rush",
+     "Float64"
+    ],
+    [
+     "first_down_pass",
+     "Float64"
+    ],
+    [
+     "first_down_penalty",
+     "Float64"
+    ],
+    [
+     "third_down_converted",
+     "Float64"
+    ],
+    [
+     "third_down_failed",
+     "Float64"
+    ],
+    [
+     "fourth_down_converted",
+     "Float64"
+    ],
+    [
+     "fourth_down_failed",
+     "Float64"
+    ],
+    [
+     "incomplete_pass",
+     "Float64"
+    ],
+    [
+     "touchback",
+     "Float64"
+    ],
+    [
+     "interception",
+     "Float64"
+    ],
+    [
+     "punt_inside_twenty",
+     "Float64"
+    ],
+    [
+     "punt_in_endzone",
+     "Float64"
+    ],
+    [
+     "punt_out_of_bounds",
+     "Float64"
+    ],
+    [
+     "punt_downed",
+     "Float64"
+    ],
+    [
+     "punt_fair_catch",
+     "Float64"
+    ],
+    [
+     "kickoff_inside_twenty",
+     "Float64"
+    ],
+    [
+     "kickoff_in_endzone",
+     "Float64"
+    ],
+    [
+     "kickoff_out_of_bounds",
+     "Float64"
+    ],
+    [
+     "kickoff_downed",
+     "Float64"
+    ],
+    [
+     "kickoff_fair_catch",
+     "Float64"
+    ],
+    [
+     "fumble_forced",
+     "Float64"
+    ],
+    [
+     "fumble_not_forced",
+     "Float64"
+    ],
+    [
+     "fumble_out_of_bounds",
+     "Float64"
+    ],
+    [
+     "solo_tackle",
+     "Float64"
+    ],
+    [
+     "safety",
+     "Float64"
+    ],
+    [
+     "penalty",
+     "Float64"
+    ],
+    [
+     "tackled_for_loss",
+     "Float64"
+    ],
+    [
+     "fumble_lost",
+     "Float64"
+    ],
+    [
+     "own_kickoff_recovery",
+     "Float64"
+    ],
+    [
+     "own_kickoff_recovery_td",
+     "Float64"
+    ],
+    [
+     "qb_hit",
+     "Float64"
+    ],
+    [
+     "rush_attempt",
+     "Float64"
+    ],
+    [
+     "pass_attempt",
+     "Float64"
+    ],
+    [
+     "sack",
+     "Float64"
+    ],
+    [
+     "touchdown",
+     "Float64"
+    ],
+    [
+     "pass_touchdown",
+     "Float64"
+    ],
+    [
+     "rush_touchdown",
+     "Float64"
+    ],
+    [
+     "return_touchdown",
+     "Float64"
+    ],
+    [
+     "extra_point_attempt",
+     "Float64"
+    ],
+    [
+     "two_point_attempt",
+     "Float64"
+    ],
+    [
+     "field_goal_attempt",
+     "Float64"
+    ],
+    [
+     "kickoff_attempt",
+     "Float64"
+    ],
+    [
+     "punt_attempt",
+     "Float64"
+    ],
+    [
+     "fumble",
+     "Float64"
+    ],
+    [
+     "complete_pass",
+     "Float64"
+    ],
+    [
+     "assist_tackle",
+     "Float64"
+    ],
+    [
+     "lateral_reception",
+     "Float64"
+    ],
+    [
+     "lateral_rush",
+     "Float64"
+    ],
+    [
+     "lateral_return",
+     "Float64"
+    ],
+    [
+     "lateral_recovery",
+     "Float64"
+    ],
+    [
+     "passer_player_id",
+     "String"
+    ],
+    [
+     "passer_player_name",
+     "String"
+    ],
+    [
+     "passing_yards",
+     "Float64"
+    ],
+    [
+     "receiver_player_id",
+     "String"
+    ],
+    [
+     "receiver_player_name",
+     "String"
+    ],
+    [
+     "receiving_yards",
+     "Float64"
+    ],
+    [
+     "rusher_player_id",
+     "String"
+    ],
+    [
+     "rusher_player_name",
+     "String"
+    ],
+    [
+     "rushing_yards",
+     "Float64"
+    ],
+    [
+     "lateral_receiver_player_id",
+     "String"
+    ],
+    [
+     "lateral_receiver_player_name",
+     "String"
+    ],
+    [
+     "lateral_receiving_yards",
+     "Float64"
+    ],
+    [
+     "lateral_rusher_player_id",
+     "String"
+    ],
+    [
+     "lateral_rusher_player_name",
+     "String"
+    ],
+    [
+     "lateral_rushing_yards",
+     "Float64"
+    ],
+    [
+     "lateral_sack_player_id",
+     "String"
+    ],
+    [
+     "lateral_sack_player_name",
+     "String"
+    ],
+    [
+     "interception_player_id",
+     "String"
+    ],
+    [
+     "interception_player_name",
+     "String"
+    ],
+    [
+     "lateral_interception_player_id",
+     "String"
+    ],
+    [
+     "lateral_interception_player_name",
+     "String"
+    ],
+    [
+     "punt_returner_player_id",
+     "String"
+    ],
+    [
+     "punt_returner_player_name",
+     "String"
+    ],
+    [
+     "lateral_punt_returner_player_id",
+     "String"
+    ],
+    [
+     "lateral_punt_returner_player_name",
+     "String"
+    ],
+    [
+     "kickoff_returner_player_name",
+     "String"
+    ],
+    [
+     "kickoff_returner_player_id",
+     "String"
+    ],
+    [
+     "lateral_kickoff_returner_player_id",
+     "String"
+    ],
+    [
+     "lateral_kickoff_returner_player_name",
+     "String"
+    ],
+    [
+     "punter_player_id",
+     "String"
+    ],
+    [
+     "punter_player_name",
+     "String"
+    ],
+    [
+     "kicker_player_name",
+     "String"
+    ],
+    [
+     "kicker_player_id",
+     "String"
+    ],
+    [
+     "own_kickoff_recovery_player_id",
+     "String"
+    ],
+    [
+     "own_kickoff_recovery_player_name",
+     "String"
+    ],
+    [
+     "blocked_player_id",
+     "String"
+    ],
+    [
+     "blocked_player_name",
+     "String"
+    ],
+    [
+     "tackle_for_loss_1_player_id",
+     "String"
+    ],
+    [
+     "tackle_for_loss_1_player_name",
+     "String"
+    ],
+    [
+     "tackle_for_loss_2_player_id",
+     "String"
+    ],
+    [
+     "tackle_for_loss_2_player_name",
+     "String"
+    ],
+    [
+     "qb_hit_1_player_id",
+     "String"
+    ],
+    [
+     "qb_hit_1_player_name",
+     "String"
+    ],
+    [
+     "qb_hit_2_player_id",
+     "String"
+    ],
+    [
+     "qb_hit_2_player_name",
+     "String"
+    ],
+    [
+     "forced_fumble_player_1_team",
+     "String"
+    ],
+    [
+     "forced_fumble_player_1_player_id",
+     "String"
+    ],
+    [
+     "forced_fumble_player_1_player_name",
+     "String"
+    ],
+    [
+     "forced_fumble_player_2_team",
+     "String"
+    ],
+    [
+     "forced_fumble_player_2_player_id",
+     "String"
+    ],
+    [
+     "forced_fumble_player_2_player_name",
+     "String"
+    ],
+    [
+     "solo_tackle_1_team",
+     "String"
+    ],
+    [
+     "solo_tackle_2_team",
+     "String"
+    ],
+    [
+     "solo_tackle_1_player_id",
+     "String"
+    ],
+    [
+     "solo_tackle_2_player_id",
+     "String"
+    ],
+    [
+     "solo_tackle_1_player_name",
+     "String"
+    ],
+    [
+     "solo_tackle_2_player_name",
+     "String"
+    ],
+    [
+     "assist_tackle_1_player_id",
+     "String"
+    ],
+    [
+     "assist_tackle_1_player_name",
+     "String"
+    ],
+    [
+     "assist_tackle_1_team",
+     "String"
+    ],
+    [
+     "assist_tackle_2_player_id",
+     "String"
+    ],
+    [
+     "assist_tackle_2_player_name",
+     "String"
+    ],
+    [
+     "assist_tackle_2_team",
+     "String"
+    ],
+    [
+     "assist_tackle_3_player_id",
+     "String"
+    ],
+    [
+     "assist_tackle_3_player_name",
+     "String"
+    ],
+    [
+     "assist_tackle_3_team",
+     "String"
+    ],
+    [
+     "assist_tackle_4_player_id",
+     "String"
+    ],
+    [
+     "assist_tackle_4_player_name",
+     "String"
+    ],
+    [
+     "assist_tackle_4_team",
+     "String"
+    ],
+    [
+     "tackle_with_assist",
+     "Float64"
+    ],
+    [
+     "tackle_with_assist_1_player_id",
+     "String"
+    ],
+    [
+     "tackle_with_assist_1_player_name",
+     "String"
+    ],
+    [
+     "tackle_with_assist_1_team",
+     "String"
+    ],
+    [
+     "tackle_with_assist_2_player_id",
+     "String"
+    ],
+    [
+     "tackle_with_assist_2_player_name",
+     "String"
+    ],
+    [
+     "tackle_with_assist_2_team",
+     "String"
+    ],
+    [
+     "pass_defense_1_player_id",
+     "String"
+    ],
+    [
+     "pass_defense_1_player_name",
+     "String"
+    ],
+    [
+     "pass_defense_2_player_id",
+     "String"
+    ],
+    [
+     "pass_defense_2_player_name",
+     "String"
+    ],
+    [
+     "fumbled_1_team",
+     "String"
+    ],
+    [
+     "fumbled_1_player_id",
+     "String"
+    ],
+    [
+     "fumbled_1_player_name",
+     "String"
+    ],
+    [
+     "fumbled_2_player_id",
+     "String"
+    ],
+    [
+     "fumbled_2_player_name",
+     "String"
+    ],
+    [
+     "fumbled_2_team",
+     "String"
+    ],
+    [
+     "fumble_recovery_1_team",
+     "String"
+    ],
+    [
+     "fumble_recovery_1_yards",
+     "Float64"
+    ],
+    [
+     "fumble_recovery_1_player_id",
+     "String"
+    ],
+    [
+     "fumble_recovery_1_player_name",
+     "String"
+    ],
+    [
+     "fumble_recovery_2_team",
+     "String"
+    ],
+    [
+     "fumble_recovery_2_yards",
+     "Float64"
+    ],
+    [
+     "fumble_recovery_2_player_id",
+     "String"
+    ],
+    [
+     "fumble_recovery_2_player_name",
+     "String"
+    ],
+    [
+     "sack_player_id",
+     "String"
+    ],
+    [
+     "sack_player_name",
+     "String"
+    ],
+    [
+     "half_sack_1_player_id",
+     "String"
+    ],
+    [
+     "half_sack_1_player_name",
+     "String"
+    ],
+    [
+     "half_sack_2_player_id",
+     "String"
+    ],
+    [
+     "half_sack_2_player_name",
+     "String"
+    ],
+    [
+     "return_team",
+     "String"
+    ],
+    [
+     "return_yards",
+     "Float64"
+    ],
+    [
+     "penalty_team",
+     "String"
+    ],
+    [
+     "penalty_player_id",
+     "String"
+    ],
+    [
+     "penalty_player_name",
+     "String"
+    ],
+    [
+     "penalty_yards",
+     "Float64"
+    ],
+    [
+     "replay_or_challenge",
+     "Float64"
+    ],
+    [
+     "replay_or_challenge_result",
+     "String"
+    ],
+    [
+     "penalty_type",
+     "String"
+    ],
+    [
+     "defensive_two_point_attempt",
+     "Float64"
+    ],
+    [
+     "defensive_two_point_conv",
+     "Float64"
+    ],
+    [
+     "defensive_extra_point_attempt",
+     "Float64"
+    ],
+    [
+     "defensive_extra_point_conv",
+     "Float64"
+    ],
+    [
+     "safety_player_name",
+     "String"
+    ],
+    [
+     "safety_player_id",
+     "String"
+    ],
+    [
+     "season",
+     "Int32"
+    ],
+    [
+     "cp",
+     "Float64"
+    ],
+    [
+     "cpoe",
+     "Float64"
+    ],
+    [
+     "series",
+     "Float64"
+    ],
+    [
+     "series_success",
+     "Float64"
+    ],
+    [
+     "series_result",
+     "String"
+    ],
+    [
+     "order_sequence",
+     "Float64"
+    ],
+    [
+     "start_time",
+     "String"
+    ],
+    [
+     "time_of_day",
+     "String"
+    ],
+    [
+     "stadium",
+     "String"
+    ],
+    [
+     "weather",
+     "String"
+    ],
+    [
+     "nfl_api_id",
+     "String"
+    ],
+    [
+     "play_clock",
+     "String"
+    ],
+    [
+     "play_deleted",
+     "Float64"
+    ],
+    [
+     "play_type_nfl",
+     "String"
+    ],
+    [
+     "special_teams_play",
+     "Float64"
+    ],
+    [
+     "st_play_type",
+     "String"
+    ],
+    [
+     "end_clock_time",
+     "String"
+    ],
+    [
+     "end_yard_line",
+     "String"
+    ],
+    [
+     "fixed_drive",
+     "Float64"
+    ],
+    [
+     "fixed_drive_result",
+     "String"
+    ],
+    [
+     "drive_real_start_time",
+     "String"
+    ],
+    [
+     "drive_play_count",
+     "Float64"
+    ],
+    [
+     "drive_time_of_possession",
+     "String"
+    ],
+    [
+     "drive_first_downs",
+     "Float64"
+    ],
+    [
+     "drive_inside20",
+     "Float64"
+    ],
+    [
+     "drive_ended_with_score",
+     "Float64"
+    ],
+    [
+     "drive_quarter_start",
+     "Float64"
+    ],
+    [
+     "drive_quarter_end",
+     "Float64"
+    ],
+    [
+     "drive_yards_penalized",
+     "Float64"
+    ],
+    [
+     "drive_start_transition",
+     "String"
+    ],
+    [
+     "drive_end_transition",
+     "String"
+    ],
+    [
+     "drive_game_clock_start",
+     "String"
+    ],
+    [
+     "drive_game_clock_end",
+     "String"
+    ],
+    [
+     "drive_start_yard_line",
+     "String"
+    ],
+    [
+     "drive_end_yard_line",
+     "String"
+    ],
+    [
+     "drive_play_id_started",
+     "Float64"
+    ],
+    [
+     "drive_play_id_ended",
+     "Float64"
+    ],
+    [
+     "away_score",
+     "Int32"
+    ],
+    [
+     "home_score",
+     "Int32"
+    ],
+    [
+     "location",
+     "String"
+    ],
+    [
+     "result",
+     "Int32"
+    ],
+    [
+     "total",
+     "Int32"
+    ],
+    [
+     "spread_line",
+     "Float64"
+    ],
+    [
+     "total_line",
+     "Float64"
+    ],
+    [
+     "div_game",
+     "Int32"
+    ],
+    [
+     "roof",
+     "String"
+    ],
+    [
+     "surface",
+     "String"
+    ],
+    [
+     "temp",
+     "Int32"
+    ],
+    [
+     "wind",
+     "Int32"
+    ],
+    [
+     "home_coach",
+     "String"
+    ],
+    [
+     "away_coach",
+     "String"
+    ],
+    [
+     "stadium_id",
+     "String"
+    ],
+    [
+     "game_stadium",
+     "String"
+    ],
+    [
+     "aborted_play",
+     "Float64"
+    ],
+    [
+     "success",
+     "Float64"
+    ],
+    [
+     "passer",
+     "String"
+    ],
+    [
+     "passer_jersey_number",
+     "Int32"
+    ],
+    [
+     "rusher",
+     "String"
+    ],
+    [
+     "rusher_jersey_number",
+     "Int32"
+    ],
+    [
+     "receiver",
+     "String"
+    ],
+    [
+     "receiver_jersey_number",
+     "Int32"
+    ],
+    [
+     "pass",
+     "Float64"
+    ],
+    [
+     "rush",
+     "Float64"
+    ],
+    [
+     "first_down",
+     "Float64"
+    ],
+    [
+     "special",
+     "Float64"
+    ],
+    [
+     "play",
+     "Float64"
+    ],
+    [
+     "passer_id",
+     "String"
+    ],
+    [
+     "rusher_id",
+     "String"
+    ],
+    [
+     "receiver_id",
+     "String"
+    ],
+    [
+     "name",
+     "String"
+    ],
+    [
+     "jersey_number",
+     "Int32"
+    ],
+    [
+     "id",
+     "String"
+    ],
+    [
+     "fantasy_player_name",
+     "String"
+    ],
+    [
+     "fantasy_player_id",
+     "String"
+    ],
+    [
+     "fantasy",
+     "String"
+    ],
+    [
+     "fantasy_id",
+     "String"
+    ],
+    [
+     "out_of_bounds",
+     "Float64"
+    ],
+    [
+     "home_opening_kickoff",
+     "Float64"
+    ],
+    [
+     "qb_epa",
+     "Float64"
+    ],
+    [
+     "xyac_epa",
+     "Float64"
+    ],
+    [
+     "xyac_mean_yardage",
+     "Float64"
+    ],
+    [
+     "xyac_median_yardage",
+     "Float64"
+    ],
+    [
+     "xyac_success",
+     "Float64"
+    ],
+    [
+     "xyac_fd",
+     "Float64"
+    ],
+    [
+     "xpass",
+     "Float64"
+    ],
+    [
+     "pass_oe",
+     "Float64"
+    ]
+   ],
+   "sample": {
+    "play_id": 1.0,
+    "game_id": "2026_01_ARI_LAC",
+    "old_game_id": "2026091308",
+    "home_team": "LAC",
+    "away_team": "ARI",
+    "season_type": "REG",
+    "week": 1,
+    "posteam": null,
+    "posteam_type": null,
+    "defteam": null,
+    "side_of_field": null,
+    "yardline_100": null,
+    "game_date": "2026-09-13",
+    "quarter_seconds_remaining": 900.0,
+    "half_seconds_remaining": 1800.0,
+    "game_seconds_remaining": 3600.0,
+    "game_half": "Half1",
+    "quarter_end": 0.0,
+    "drive": null,
+    "sp": 0.0,
+    "qtr": 1.0,
+    "down": null,
+    "goal_to_go": 0.0,
+    "time": "15:00",
+    "yrdln": "LAC 35",
+    "ydstogo": 0.0,
+    "ydsnet": null,
+    "desc": "GAME",
+    "play_type": null,
+    "yards_gained": null,
+    "shotgun": 0.0,
+    "no_huddle": 0.0,
+    "qb_dropback": null,
+    "qb_kneel": 0.0,
+    "qb_spike": 0.0,
+    "qb_scramble": 0.0,
+    "pass_length": null,
+    "pass_location": null,
+    "air_yards": null,
+    "yards_after_catch": null,
+    "run_location": null,
+    "run_gap": null,
+    "field_goal_result": null,
+    "kick_distance": null,
+    "extra_point_result": null,
+    "two_point_conv_result": null,
+    "home_timeouts_remaining": 3.0,
+    "away_timeouts_remaining": 3.0,
+    "timeout": null,
+    "timeout_team": null,
+    "td_team": null,
+    "td_player_name": null,
+    "td_player_id": null,
+    "posteam_timeouts_remaining": null,
+    "defteam_timeouts_remaining": null,
+    "total_home_score": 0.0,
+    "total_away_score": 0.0,
+    "posteam_score": null,
+    "defteam_score": null,
+    "score_differential": null,
+    "posteam_score_post": null,
+    "defteam_score_post": null,
+    "score_differential_post": null,
+    "no_score_prob": 0.0,
+    "opp_fg_prob": 0.0,
+    "opp_safety_prob": 0.0,
+    "opp_td_prob": 0.0,
+    "fg_prob": 0.0,
+    "safety_prob": 0.0,
+    "td_prob": 0.0,
+    "extra_point_prob": 0.0,
+    "two_point_conversion_prob": 0.0,
+    "ep": 0.9842952142037044,
+    "epa": -0.0,
+    "total_home_epa": 0.0,
+    "total_away_epa": 0.0,
+    "total_home_rush_epa": 0.0,
+    "total_away_rush_epa": 0.0,
+    "total_home_pass_epa": 0.0,
+    "total_away_pass_epa": 0.0,
+    "air_epa": null,
+    "yac_epa": null,
+    "comp_air_epa": null,
+    "comp_yac_epa": null,
+    "total_home_comp_air_epa": 0.0,
+    "total_away_comp_air_epa": 0.0,
+    "total_home_comp_yac_epa": 0.0,
+    "total_away_comp_yac_epa": 0.0,
+    "total_home_raw_air_epa": 0.0,
+    "total_away_raw_air_epa": 0.0,
+    "total_home_raw_yac_epa": 0.0,
+    "total_away_raw_yac_epa": 0.0,
+    "wp": 0.433546245098114,
+    "def_wp": 0.566453754901886,
+    "home_wp": 0.566453754901886,
+    "away_wp": 0.433546245098114,
+    "wpa": -0.0,
+    "vegas_wpa": -0.0,
+    "vegas_home_wpa": 0.0,
+    "home_wp_post": null,
+    "away_wp_post": null,
+    "vegas_wp": 0.235228495979943,
+    "vegas_home_wp": 0.764771504020057,
+    "total_home_rush_wpa": 0.0,
+    "total_away_rush_wpa": 0.0,
+    "total_home_pass_wpa": 0.0,
+    "total_away_pass_wpa": 0.0,
+    "air_wpa": null,
+    "yac_wpa": null,
+    "comp_air_wpa": null,
+    "comp_yac_wpa": null,
+    "total_home_comp_air_wpa": 0.0,
+    "total_away_comp_air_wpa": 0.0,
+    "total_home_comp_yac_wpa": 0.0,
+    "total_away_comp_yac_wpa": 0.0,
+    "total_home_raw_air_wpa": 0.0,
+    "total_away_raw_air_wpa": 0.0,
+    "total_home_raw_yac_wpa": 0.0,
+    "total_away_raw_yac_wpa": 0.0,
+    "punt_blocked": null,
+    "first_down_rush": null,
+    "first_down_pass": null,
+    "first_down_penalty": null,
+    "third_down_converted": null,
+    "third_down_failed": null,
+    "fourth_down_converted": null,
+    "fourth_down_failed": null,
+    "incomplete_pass": null,
+    "touchback": 0.0,
+    "interception": null,
+    "punt_inside_twenty": null,
+    "punt_in_endzone": null,
+    "punt_out_of_bounds": null,
+    "punt_downed": null,
+    "punt_fair_catch": null,
+    "kickoff_inside_twenty": null,
+    "kickoff_in_endzone": null,
+    "kickoff_out_of_bounds": null,
+    "kickoff_downed": null,
+    "kickoff_fair_catch": null,
+    "fumble_forced": null,
+    "fumble_not_forced": null,
+    "fumble_out_of_bounds": null,
+    "solo_tackle": null,
+    "safety": null,
+    "penalty": null,
+    "tackled_for_loss": null,
+    "fumble_lost": null,
+    "own_kickoff_recovery": null,
+    "own_kickoff_recovery_td": null,
+    "qb_hit": null,
+    "rush_attempt": null,
+    "pass_attempt": null,
+    "sack": null,
+    "touchdown": null,
+    "pass_touchdown": null,
+    "rush_touchdown": null,
+    "return_touchdown": null,
+    "extra_point_attempt": null,
+    "two_point_attempt": null,
+    "field_goal_attempt": null,
+    "kickoff_attempt": null,
+    "punt_attempt": null,
+    "fumble": null,
+    "complete_pass": null,
+    "assist_tackle": null,
+    "lateral_reception": null,
+    "lateral_rush": null,
+    "lateral_return": null,
+    "lateral_recovery": null,
+    "passer_player_id": null,
+    "passer_player_name": null,
+    "passing_yards": null,
+    "receiver_player_id": null,
+    "receiver_player_name": null,
+    "receiving_yards": null,
+    "rusher_player_id": null,
+    "rusher_player_name": null,
+    "rushing_yards": null,
+    "lateral_receiver_player_id": null,
+    "lateral_receiver_player_name": null,
+    "lateral_receiving_yards": null,
+    "lateral_rusher_player_id": null,
+    "lateral_rusher_player_name": null,
+    "lateral_rushing_yards": null,
+    "lateral_sack_player_id": null,
+    "lateral_sack_player_name": null,
+    "interception_player_id": null,
+    "interception_player_name": null,
+    "lateral_interception_player_id": null,
+    "lateral_interception_player_name": null,
+    "punt_returner_player_id": null,
+    "punt_returner_player_name": null,
+    "lateral_punt_returner_player_id": null,
+    "lateral_punt_returner_player_name": null,
+    "kickoff_returner_player_name": null,
+    "kickoff_returner_player_id": null,
+    "lateral_kickoff_returner_player_id": null,
+    "lateral_kickoff_returner_player_name": null,
+    "punter_player_id": null,
+    "punter_player_name": null,
+    "kicker_player_name": null,
+    "kicker_player_id": null,
+    "own_kickoff_recovery_player_id": null,
+    "own_kickoff_recovery_player_name": null,
+    "blocked_player_id": null,
+    "blocked_player_name": null,
+    "tackle_for_loss_1_player_id": null,
+    "tackle_for_loss_1_player_name": null,
+    "tackle_for_loss_2_player_id": null,
+    "tackle_for_loss_2_player_name": null,
+    "qb_hit_1_player_id": null,
+    "qb_hit_1_player_name": null,
+    "qb_hit_2_player_id": null,
+    "qb_hit_2_player_name": null,
+    "forced_fumble_player_1_team": null,
+    "forced_fumble_player_1_player_id": null,
+    "forced_fumble_player_1_player_name": null,
+    "forced_fumble_player_2_team": null,
+    "forced_fumble_player_2_player_id": null,
+    "forced_fumble_player_2_player_name": null,
+    "solo_tackle_1_team": null,
+    "solo_tackle_2_team": null,
+    "solo_tackle_1_player_id": null,
+    "solo_tackle_2_player_id": null,
+    "solo_tackle_1_player_name": null,
+    "solo_tackle_2_player_name": null,
+    "assist_tackle_1_player_id": null,
+    "assist_tackle_1_player_name": null,
+    "assist_tackle_1_team": null,
+    "assist_tackle_2_player_id": null,
+    "assist_tackle_2_player_name": null,
+    "assist_tackle_2_team": null,
+    "assist_tackle_3_player_id": null,
+    "assist_tackle_3_player_name": null,
+    "assist_tackle_3_team": null,
+    "assist_tackle_4_player_id": null,
+    "assist_tackle_4_player_name": null,
+    "assist_tackle_4_team": null,
+    "tackle_with_assist": null,
+    "tackle_with_assist_1_player_id": null,
+    "tackle_with_assist_1_player_name": null,
+    "tackle_with_assist_1_team": null,
+    "tackle_with_assist_2_player_id": null,
+    "tackle_with_assist_2_player_name": null,
+    "tackle_with_assist_2_team": null,
+    "pass_defense_1_player_id": null,
+    "pass_defense_1_player_name": null,
+    "pass_defense_2_player_id": null,
+    "pass_defense_2_player_name": null,
+    "fumbled_1_team": null,
+    "fumbled_1_player_id": null,
+    "fumbled_1_player_name": null,
+    "fumbled_2_player_id": null,
+    "fumbled_2_player_name": null,
+    "fumbled_2_team": null,
+    "fumble_recovery_1_team": null,
+    "fumble_recovery_1_yards": null,
+    "fumble_recovery_1_player_id": null,
+    "fumble_recovery_1_player_name": null,
+    "fumble_recovery_2_team": null,
+    "fumble_recovery_2_yards": null,
+    "fumble_recovery_2_player_id": null,
+    "fumble_recovery_2_player_name": null,
+    "sack_player_id": null,
+    "sack_player_name": null,
+    "half_sack_1_player_id": null,
+    "half_sack_1_player_name": null,
+    "half_sack_2_player_id": null,
+    "half_sack_2_player_name": null,
+    "return_team": null,
+    "return_yards": null,
+    "penalty_team": null,
+    "penalty_player_id": null,
+    "penalty_player_name": null,
+    "penalty_yards": null,
+    "replay_or_challenge": 0.0,
+    "replay_or_challenge_result": null,
+    "penalty_type": null,
+    "defensive_two_point_attempt": null,
+    "defensive_two_point_conv": null,
+    "defensive_extra_point_attempt": null,
+    "defensive_extra_point_conv": null,
+    "safety_player_name": null,
+    "safety_player_id": null,
+    "season": 2026,
+    "cp": null,
+    "cpoe": null,
+    "series": 1.0,
+    "series_success": 1.0,
+    "series_result": "First down",
+    "order_sequence": 1.0,
+    "start_time": "9/13/26, 16:25:43",
+    "time_of_day": null,
+    "stadium": "SoFi Stadium",
+    "weather": "Sunny Temp: 78\u00b0 F, Humidity: 70%, Wind: SW 6 mph",
+    "nfl_api_id": "a9a87603-4feb-11f1-abca-2c54536568a9",
+    "play_clock": "0",
+    "play_deleted": 0.0,
+    "play_type_nfl": "GAME_START",
+    "special_teams_play": 0.0,
+    "st_play_type": null,
+    "end_clock_time": null,
+    "end_yard_line": null,
+    "fixed_drive": 1.0,
+    "fixed_drive_result": "Touchdown",
+    "drive_real_start_time": null,
+    "drive_play_count": null,
+    "drive_time_of_possession": null,
+    "drive_first_downs": null,
+    "drive_inside20": null,
+    "drive_ended_with_score": null,
+    "drive_quarter_start": null,
+    "drive_quarter_end": null,
+    "drive_yards_penalized": null,
+    "drive_start_transition": null,
+    "drive_end_transition": null,
+    "drive_game_clock_start": null,
+    "drive_game_clock_end": null,
+    "drive_start_yard_line": null,
+    "drive_end_yard_line": null,
+    "drive_play_id_started": null,
+    "drive_play_id_ended": null,
+    "away_score": 26,
+    "home_score": 14,
+    "location": "Home",
+    "result": -12,
+    "total": 40,
+    "spread_line": 8.5,
+    "total_line": 47.5,
+    "div_game": 0,
+    "roof": "dome",
+    "surface": "matrixturf",
+    "temp": null,
+    "wind": null,
+    "home_coach": "Jim Harbaugh",
+    "away_coach": "Mike LaFleur",
+    "stadium_id": "LAX01",
+    "game_stadium": "SoFi Stadium",
+    "aborted_play": 0.0,
+    "success": 0.0,
+    "passer": null,
+    "passer_jersey_number": null,
+    "rusher": null,
+    "rusher_jersey_number": null,
+    "receiver": null,
+    "receiver_jersey_number": null,
+    "pass": 0.0,
+    "rush": 0.0,
+    "first_down": null,
+    "special": 0.0,
+    "play": 0.0,
+    "passer_id": null,
+    "rusher_id": null,
+    "receiver_id": null,
+    "name": null,
+    "jersey_number": null,
+    "id": null,
+    "fantasy_player_name": null,
+    "fantasy_player_id": null,
+    "fantasy": null,
+    "fantasy_id": null,
+    "out_of_bounds": 0.0,
+    "home_opening_kickoff": 0.0,
+    "qb_epa": -0.0,
+    "xyac_epa": null,
+    "xyac_mean_yardage": null,
+    "xyac_median_yardage": null,
+    "xyac_success": null,
+    "xyac_fd": null,
+    "xpass": null,
+    "pass_oe": null
+   },
+   "nflverse_metadata": "{'nflverse_nflfastR_version': '7.0.0.9003', 'nflverse_timestamp': '2026-12-31 05"
+  }
+ }
+}
